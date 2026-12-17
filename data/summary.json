@@ -1,0 +1,233 @@
+{
+ "window": [
+  "2026-01-01",
+  "2026-12-17"
+ ],
+ "images": 187,
+ "counted": 183,
+ "official": 49,
+ "calendar_excluded": [
+  "authentik",
+  "bookstack",
+  "clickhouse",
+  "cloudflared",
+  "collabora",
+  "esphome",
+  "home-assistant",
+  "neo4j",
+  "nocodb",
+  "pi-hole",
+  "sonarqube",
+  "ubuntu"
+ ],
+ "no_data": [
+  "bitnami-minio",
+  "bitnami-postgresql",
+  "bitnami-redis",
+  "plex"
+ ],
+ "zero_x": [
+  "alertmanager",
+  "beszel",
+  "calibre-web",
+  "changedetection",
+  "dokploy",
+  "frigate",
+  "headscale",
+  "kavita",
+  "kopia",
+  "lldap",
+  "navidrome",
+  "netbird",
+  "ollama",
+  "open-webui",
+  "otel-collector",
+  "restic-rest-server",
+  "vllm"
+ ],
+ "jumps": 54,
+ "images_with_jump": 45,
+ "share": 0.246,
+ "jumps_without_renumbering": 52,
+ "images_without_renumbering": 43,
+ "by_month": {
+  "2026-01": 5,
+  "2026-02": 3,
+  "2026-03": 3,
+  "2026-04": 2,
+  "2026-05": 3,
+  "2026-06": 3,
+  "2026-07": 8,
+  "2026-08": 3,
+  "2026-09": 7,
+  "2026-10": 4,
+  "2026-11": 11,
+  "2026-12": 2
+ },
+ "by_group": {
+  "apps": {
+   "images": 38,
+   "with_jump": 15,
+   "which": [
+    "directus",
+    "docker-mailserver",
+    "drupal",
+    "homarr",
+    "homepage",
+    "listmonk",
+    "mattermost",
+    "node-red",
+    "odoo",
+    "paperless-ngx",
+    "redmine",
+    "rocket-chat",
+    "stalwart",
+    "wikijs",
+    "wordpress"
+   ]
+  },
+  "database": {
+   "images": 30,
+   "with_jump": 8,
+   "which": [
+    "adminer",
+    "mariadb",
+    "milvus",
+    "mongodb",
+    "mysql",
+    "postgresql",
+    "solr",
+    "typesense"
+   ]
+  },
+  "observability": {
+   "images": 23,
+   "with_jump": 7,
+   "which": [
+    "dozzle",
+    "glances",
+    "gotify",
+    "grafana",
+    "healthchecks",
+    "matomo",
+    "tempo"
+   ]
+  },
+  "media": {
+   "images": 16,
+   "with_jump": 5,
+   "which": [
+    "immich",
+    "jellyfin",
+    "jellyseerr",
+    "prowlarr",
+    "radarr"
+   ]
+  },
+  "git-ci": {
+   "images": 9,
+   "with_jump": 2,
+   "which": [
+    "gitea",
+    "renovate"
+   ]
+  },
+  "ai-apps": {
+   "images": 7,
+   "with_jump": 2,
+   "which": [
+    "langfuse",
+    "n8n"
+   ]
+  },
+  "proxy": {
+   "images": 11,
+   "with_jump": 1,
+   "which": [
+    "varnish"
+   ]
+  },
+  "storage": {
+   "images": 11,
+   "with_jump": 1,
+   "which": [
+    "nextcloud"
+   ]
+  },
+  "auth": {
+   "images": 9,
+   "with_jump": 1,
+   "which": [
+    "vault"
+   ]
+  },
+  "runtimes": {
+   "images": 8,
+   "with_jump": 1,
+   "which": [
+    "nodejs"
+   ]
+  },
+  "network": {
+   "images": 7,
+   "with_jump": 1,
+   "which": [
+    "adguard-home"
+   ]
+  },
+  "ai-local": {
+   "images": 4,
+   "with_jump": 1,
+   "which": [
+    "localai"
+   ]
+  },
+  "containers": {
+   "images": 7,
+   "with_jump": 0,
+   "which": []
+  },
+  "base": {
+   "images": 3,
+   "with_jump": 0,
+   "which": []
+  }
+ },
+ "no_latest_on_hub": [
+  "bitnami/minio",
+  "goharbor/harbor-core",
+  "library/elasticsearch",
+  "minio/minio",
+  "timescale/timescaledb",
+  "typesense/typesense"
+ ],
+ "archived": [
+  "filebrowser",
+  "flowise",
+  "minio",
+  "text-generation-inference",
+  "varnish",
+  "watchtower"
+ ],
+ "pulls_total": 211123905799,
+ "pulls_by_group": {
+  "database": 63481515755,
+  "proxy": 25139060174,
+  "runtimes": 25069376303,
+  "base": 24870413346,
+  "observability": 21525781709,
+  "containers": 15549993711,
+  "git-ci": 8961987340,
+  "storage": 8866227488,
+  "media": 8633573113,
+  "apps": 5995453578,
+  "network": 1526254641,
+  "auth": 860423691,
+  "ai-apps": 367065885,
+  "ai-local": 276779065
+ },
+ "eol_2027": {
+  "versions": 77,
+  "products": 34
+ }
+}

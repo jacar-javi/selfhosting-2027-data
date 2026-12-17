@@ -1,0 +1,1203 @@
+{
+ "_about": "Images analysed in the State of self-hosting 2027 report: the 87 images of the jacar.es change radar plus 100 added for the report. official = name under library/ in docker-library/official-images; image = Docker Hub repository (ghcr-only/ or gcr-only/ = not on Docker Hub); repo = GitHub repository whose stable releases date the jumps of non-official images; eol_products = endoflife.date products checked for 2027.",
+ "images": [
+  {
+   "project": "caddy",
+   "official": "caddy",
+   "repo": "caddyserver/caddy",
+   "group": "proxy"
+  },
+  {
+   "project": "traefik",
+   "official": "traefik",
+   "repo": "traefik/traefik",
+   "group": "proxy"
+  },
+  {
+   "project": "nginx",
+   "official": "nginx",
+   "repo": "nginx/nginx",
+   "group": "proxy"
+  },
+  {
+   "project": "nginx-proxy-manager",
+   "image": "jc21/nginx-proxy-manager",
+   "repo": "NginxProxyManager/nginx-proxy-manager",
+   "group": "proxy",
+   "aliases": [
+    "Nginx Proxy Manager"
+   ]
+  },
+  {
+   "project": "haproxy",
+   "official": "haproxy",
+   "repo": "haproxy/haproxy",
+   "group": "proxy"
+  },
+  {
+   "project": "cloudflared",
+   "image": "cloudflare/cloudflared",
+   "repo": "cloudflare/cloudflared",
+   "group": "proxy"
+  },
+  {
+   "project": "crowdsec",
+   "image": "crowdsecurity/crowdsec",
+   "repo": "crowdsecurity/crowdsec",
+   "group": "proxy"
+  },
+  {
+   "project": "vaultwarden",
+   "image": "vaultwarden/server",
+   "repo": "dani-garcia/vaultwarden",
+   "group": "auth"
+  },
+  {
+   "project": "vault",
+   "image": "hashicorp/vault",
+   "repo": "hashicorp/vault",
+   "group": "auth",
+   "aliases": [
+    "HashiCorp Vault"
+   ]
+  },
+  {
+   "project": "openbao",
+   "image": "openbao/openbao",
+   "repo": "openbao/openbao",
+   "group": "auth"
+  },
+  {
+   "project": "authelia",
+   "image": "authelia/authelia",
+   "repo": "authelia/authelia",
+   "group": "auth"
+  },
+  {
+   "project": "netbird",
+   "image": "netbirdio/netbird",
+   "repo": "netbirdio/netbird",
+   "group": "network"
+  },
+  {
+   "project": "headscale",
+   "image": "headscale/headscale",
+   "repo": "juanfont/headscale",
+   "group": "network"
+  },
+  {
+   "project": "tailscale",
+   "image": "tailscale/tailscale",
+   "repo": "tailscale/tailscale",
+   "group": "network"
+  },
+  {
+   "project": "pi-hole",
+   "image": "pihole/pihole",
+   "repo": "pi-hole/docker-pi-hole",
+   "group": "network",
+   "aliases": [
+    "Pi-hole",
+    "pihole"
+   ]
+  },
+  {
+   "project": "adguard-home",
+   "image": "adguard/adguardhome",
+   "repo": "AdguardTeam/AdGuardHome",
+   "group": "network",
+   "aliases": [
+    "AdGuard Home"
+   ]
+  },
+  {
+   "project": "postgresql",
+   "official": "postgres",
+   "repo": null,
+   "group": "database",
+   "aliases": [
+    "postgres"
+   ]
+  },
+  {
+   "project": "mariadb",
+   "official": "mariadb",
+   "repo": null,
+   "group": "database"
+  },
+  {
+   "project": "mysql",
+   "official": "mysql",
+   "repo": null,
+   "group": "database"
+  },
+  {
+   "project": "redis",
+   "official": "redis",
+   "repo": "redis/redis",
+   "group": "database"
+  },
+  {
+   "project": "valkey",
+   "image": "valkey/valkey",
+   "repo": "valkey-io/valkey",
+   "group": "database"
+  },
+  {
+   "project": "mongodb",
+   "official": "mongo",
+   "repo": "mongodb/mongo",
+   "group": "database",
+   "aliases": [
+    "mongo"
+   ]
+  },
+  {
+   "project": "elasticsearch",
+   "official": "elasticsearch",
+   "repo": "elastic/elasticsearch",
+   "group": "database"
+  },
+  {
+   "project": "opensearch",
+   "image": "opensearchproject/opensearch",
+   "repo": "opensearch-project/OpenSearch",
+   "group": "database"
+  },
+  {
+   "project": "influxdb",
+   "official": "influxdb",
+   "repo": "influxdata/influxdb",
+   "group": "database"
+  },
+  {
+   "project": "clickhouse",
+   "image": "clickhouse/clickhouse-server",
+   "repo": "ClickHouse/ClickHouse",
+   "group": "database"
+  },
+  {
+   "project": "rabbitmq",
+   "official": "rabbitmq",
+   "repo": "rabbitmq/rabbitmq-server",
+   "group": "database"
+  },
+  {
+   "project": "timescaledb",
+   "image": "timescale/timescaledb",
+   "repo": "timescale/timescaledb",
+   "group": "database"
+  },
+  {
+   "project": "qdrant",
+   "image": "qdrant/qdrant",
+   "repo": "qdrant/qdrant",
+   "group": "database"
+  },
+  {
+   "project": "minio",
+   "image": "minio/minio",
+   "repo": "minio/minio",
+   "group": "storage"
+  },
+  {
+   "project": "bitnami-minio",
+   "image": "bitnami/minio",
+   "repo": null,
+   "group": "storage",
+   "aliases": [
+    "bitnami/minio"
+   ]
+  },
+  {
+   "project": "bitnami-postgresql",
+   "image": "bitnami/postgresql",
+   "repo": null,
+   "group": "storage",
+   "aliases": [
+    "bitnami/postgresql"
+   ]
+  },
+  {
+   "project": "bitnami-redis",
+   "image": "bitnami/redis",
+   "repo": null,
+   "group": "storage",
+   "aliases": [
+    "bitnami/redis"
+   ]
+  },
+  {
+   "project": "rustfs",
+   "image": "rustfs/rustfs",
+   "repo": "rustfs/rustfs",
+   "group": "storage"
+  },
+  {
+   "project": "syncthing",
+   "image": "syncthing/syncthing",
+   "repo": "syncthing/syncthing",
+   "group": "storage"
+  },
+  {
+   "project": "nextcloud",
+   "official": "nextcloud",
+   "repo": "nextcloud/server",
+   "group": "storage"
+  },
+  {
+   "project": "collabora",
+   "image": "collabora/code",
+   "repo": "CollaboraOnline/online",
+   "group": "storage"
+  },
+  {
+   "project": "ollama",
+   "image": "ollama/ollama",
+   "repo": "ollama/ollama",
+   "group": "ai-local"
+  },
+  {
+   "project": "vllm",
+   "image": "vllm/vllm-openai",
+   "repo": "vllm-project/vllm",
+   "group": "ai-local"
+  },
+  {
+   "project": "localai",
+   "image": "localai/localai",
+   "repo": "mudler/LocalAI",
+   "group": "ai-local"
+  },
+  {
+   "project": "anythingllm",
+   "image": "mintplexlabs/anythingllm",
+   "repo": "Mintplex-Labs/anything-llm",
+   "group": "ai-apps"
+  },
+  {
+   "project": "dify",
+   "image": "langgenius/dify-api",
+   "repo": "langgenius/dify",
+   "group": "ai-apps"
+  },
+  {
+   "project": "flowise",
+   "image": "flowiseai/flowise",
+   "repo": "FlowiseAI/Flowise",
+   "group": "ai-apps"
+  },
+  {
+   "project": "n8n",
+   "image": "n8nio/n8n",
+   "repo": "n8n-io/n8n",
+   "group": "ai-apps"
+  },
+  {
+   "project": "langfuse",
+   "image": "langfuse/langfuse",
+   "repo": "langfuse/langfuse",
+   "group": "ai-apps"
+  },
+  {
+   "project": "gitea",
+   "image": "gitea/gitea",
+   "repo": "go-gitea/gitea",
+   "group": "git-ci"
+  },
+  {
+   "project": "gitlab",
+   "image": "gitlab/gitlab-ce",
+   "repo": "gitlabhq/gitlabhq",
+   "group": "git-ci"
+  },
+  {
+   "project": "woodpecker",
+   "image": "woodpeckerci/woodpecker-server",
+   "repo": "woodpecker-ci/woodpecker",
+   "group": "git-ci"
+  },
+  {
+   "project": "jenkins",
+   "image": "jenkins/jenkins",
+   "repo": "jenkinsci/jenkins",
+   "group": "git-ci"
+  },
+  {
+   "project": "harbor",
+   "image": "goharbor/harbor-core",
+   "repo": "goharbor/harbor",
+   "group": "git-ci"
+  },
+  {
+   "project": "renovate",
+   "image": "renovate/renovate",
+   "repo": "renovatebot/renovate",
+   "group": "git-ci"
+  },
+  {
+   "project": "docker-engine",
+   "official": "docker",
+   "repo": "moby/moby",
+   "group": "containers",
+   "aliases": [
+    "moby",
+    "Docker Engine"
+   ]
+  },
+  {
+   "project": "docker-registry",
+   "official": "registry",
+   "repo": "distribution/distribution",
+   "group": "containers"
+  },
+  {
+   "project": "watchtower",
+   "image": "containrrr/watchtower",
+   "repo": "containrrr/watchtower",
+   "group": "containers"
+  },
+  {
+   "project": "portainer",
+   "image": "portainer/portainer-ce",
+   "repo": "portainer/portainer",
+   "group": "containers"
+  },
+  {
+   "project": "dockge",
+   "image": "louislam/dockge",
+   "repo": "louislam/dockge",
+   "group": "containers"
+  },
+  {
+   "project": "dokploy",
+   "image": "dokploy/dokploy",
+   "repo": "Dokploy/dokploy",
+   "group": "containers"
+  },
+  {
+   "project": "k3s",
+   "image": "rancher/k3s",
+   "repo": "k3s-io/k3s",
+   "group": "containers"
+  },
+  {
+   "project": "grafana",
+   "image": "grafana/grafana",
+   "repo": "grafana/grafana",
+   "group": "observability"
+  },
+  {
+   "project": "prometheus",
+   "image": "prom/prometheus",
+   "repo": "prometheus/prometheus",
+   "group": "observability"
+  },
+  {
+   "project": "loki",
+   "image": "grafana/loki",
+   "repo": "grafana/loki",
+   "group": "observability"
+  },
+  {
+   "project": "uptime-kuma",
+   "image": "louislam/uptime-kuma",
+   "repo": "louislam/uptime-kuma",
+   "group": "observability",
+   "aliases": [
+    "Uptime Kuma"
+   ]
+  },
+  {
+   "project": "netdata",
+   "image": "netdata/netdata",
+   "repo": "netdata/netdata",
+   "group": "observability"
+  },
+  {
+   "project": "beszel",
+   "image": "henrygd/beszel",
+   "repo": "henrygd/beszel",
+   "group": "observability"
+  },
+  {
+   "project": "dozzle",
+   "image": "amir20/dozzle",
+   "repo": "amir20/dozzle",
+   "group": "observability"
+  },
+  {
+   "project": "matomo",
+   "official": "matomo",
+   "repo": "matomo-org/matomo",
+   "group": "observability"
+  },
+  {
+   "project": "ntfy",
+   "image": "binwiederhier/ntfy",
+   "repo": "binwiederhier/ntfy",
+   "group": "observability"
+  },
+  {
+   "project": "jellyfin",
+   "image": "jellyfin/jellyfin",
+   "repo": "jellyfin/jellyfin",
+   "group": "media"
+  },
+  {
+   "project": "plex",
+   "image": "plexinc/pms-docker",
+   "repo": null,
+   "group": "media"
+  },
+  {
+   "project": "radarr",
+   "image": "linuxserver/radarr",
+   "repo": "Radarr/Radarr",
+   "group": "media"
+  },
+  {
+   "project": "sonarr",
+   "image": "linuxserver/sonarr",
+   "repo": "Sonarr/Sonarr",
+   "group": "media"
+  },
+  {
+   "project": "prowlarr",
+   "image": "linuxserver/prowlarr",
+   "repo": "Prowlarr/Prowlarr",
+   "group": "media"
+  },
+  {
+   "project": "navidrome",
+   "image": "deluan/navidrome",
+   "repo": "navidrome/navidrome",
+   "group": "media"
+  },
+  {
+   "project": "audiobookshelf",
+   "image": "advplyr/audiobookshelf",
+   "repo": "advplyr/audiobookshelf",
+   "group": "media"
+  },
+  {
+   "project": "home-assistant",
+   "image": "homeassistant/home-assistant",
+   "repo": "home-assistant/core",
+   "group": "apps",
+   "aliases": [
+    "Home Assistant"
+   ]
+  },
+  {
+   "project": "wordpress",
+   "official": "wordpress",
+   "repo": "WordPress/WordPress",
+   "group": "apps"
+  },
+  {
+   "project": "ghost",
+   "official": "ghost",
+   "repo": "TryGhost/Ghost",
+   "group": "apps"
+  },
+  {
+   "project": "bookstack",
+   "image": "linuxserver/bookstack",
+   "repo": "BookStackApp/BookStack",
+   "group": "apps"
+  },
+  {
+   "project": "outline",
+   "image": "outlinewiki/outline",
+   "repo": "outline/outline",
+   "group": "apps"
+  },
+  {
+   "project": "freshrss",
+   "image": "freshrss/freshrss",
+   "repo": "FreshRSS/FreshRSS",
+   "group": "apps"
+  },
+  {
+   "project": "synapse",
+   "image": "matrixdotorg/synapse",
+   "repo": "element-hq/synapse",
+   "group": "apps"
+  },
+  {
+   "project": "listmonk",
+   "image": "listmonk/listmonk",
+   "repo": "knadh/listmonk",
+   "group": "apps"
+  },
+  {
+   "project": "odoo",
+   "official": "odoo",
+   "repo": "odoo/odoo",
+   "group": "apps"
+  },
+  {
+   "project": "stalwart",
+   "image": "stalwartlabs/stalwart",
+   "repo": "stalwartlabs/stalwart",
+   "group": "apps"
+  },
+  {
+   "project": "python",
+   "official": "python",
+   "repo": null,
+   "group": "runtimes"
+  },
+  {
+   "project": "nodejs",
+   "official": "node",
+   "repo": null,
+   "group": "runtimes",
+   "aliases": [
+    "Node.js"
+   ]
+  },
+  {
+   "project": "php",
+   "official": "php",
+   "repo": null,
+   "group": "runtimes"
+  },
+  {
+   "project": "httpd",
+   "repo": "apache/httpd",
+   "group": "proxy",
+   "official": "httpd"
+  },
+  {
+   "project": "varnish",
+   "repo": "varnishcache/varnish-cache",
+   "group": "proxy",
+   "official": "varnish"
+  },
+  {
+   "project": "kong",
+   "repo": "Kong/kong",
+   "group": "proxy",
+   "official": "kong"
+  },
+  {
+   "project": "wg-easy",
+   "repo": "wg-easy/wg-easy",
+   "group": "network",
+   "image": "ghcr-only/wg-easy"
+  },
+  {
+   "project": "memcached",
+   "repo": "memcached/memcached",
+   "group": "database",
+   "official": "memcached"
+  },
+  {
+   "project": "couchdb",
+   "repo": "apache/couchdb",
+   "group": "database",
+   "official": "couchdb"
+  },
+  {
+   "project": "neo4j",
+   "repo": "neo4j/neo4j",
+   "group": "database",
+   "official": "neo4j"
+  },
+  {
+   "project": "cassandra",
+   "repo": "apache/cassandra",
+   "group": "database",
+   "official": "cassandra"
+  },
+  {
+   "project": "percona",
+   "repo": null,
+   "group": "database",
+   "official": "percona"
+  },
+  {
+   "project": "nats",
+   "repo": "nats-io/nats-server",
+   "group": "database",
+   "official": "nats"
+  },
+  {
+   "project": "solr",
+   "repo": "apache/solr",
+   "group": "database",
+   "official": "solr"
+  },
+  {
+   "project": "zookeeper",
+   "repo": "apache/zookeeper",
+   "group": "database",
+   "official": "zookeeper"
+  },
+  {
+   "project": "meilisearch",
+   "repo": "meilisearch/meilisearch",
+   "group": "database",
+   "image": "getmeili/meilisearch"
+  },
+  {
+   "project": "typesense",
+   "repo": "typesense/typesense",
+   "group": "database",
+   "image": "typesense/typesense"
+  },
+  {
+   "project": "weaviate",
+   "repo": "weaviate/weaviate",
+   "group": "database",
+   "image": "semitechnologies/weaviate"
+  },
+  {
+   "project": "chroma",
+   "repo": "chroma-core/chroma",
+   "group": "database",
+   "image": "chromadb/chroma"
+  },
+  {
+   "project": "milvus",
+   "repo": "milvus-io/milvus",
+   "group": "database",
+   "image": "milvusdb/milvus"
+  },
+  {
+   "project": "adminer",
+   "repo": "vrana/adminer",
+   "group": "database",
+   "official": "adminer"
+  },
+  {
+   "project": "phpmyadmin",
+   "repo": "phpmyadmin/phpmyadmin",
+   "group": "database",
+   "official": "phpmyadmin"
+  },
+  {
+   "project": "pgadmin",
+   "repo": "pgadmin-org/pgadmin4",
+   "group": "database",
+   "image": "dpage/pgadmin4"
+  },
+  {
+   "project": "mongo-express",
+   "repo": "mongo-express/mongo-express",
+   "group": "database",
+   "official": "mongo-express"
+  },
+  {
+   "project": "seaweedfs",
+   "repo": "seaweedfs/seaweedfs",
+   "group": "storage",
+   "image": "chrislusf/seaweedfs"
+  },
+  {
+   "project": "seafile",
+   "repo": "haiwen/seafile",
+   "group": "storage",
+   "image": "seafileltd/seafile-mc"
+  },
+  {
+   "project": "filebrowser",
+   "repo": "filebrowser/filebrowser",
+   "group": "storage",
+   "image": "filebrowser/filebrowser"
+  },
+  {
+   "project": "immich",
+   "repo": "immich-app/immich",
+   "group": "media",
+   "image": "ghcr-only/immich"
+  },
+  {
+   "project": "photoprism",
+   "repo": "photoprism/photoprism",
+   "group": "media",
+   "image": "photoprism/photoprism"
+  },
+  {
+   "project": "paperless-ngx",
+   "repo": "paperless-ngx/paperless-ngx",
+   "group": "apps",
+   "image": "paperlessngx/paperless-ngx"
+  },
+  {
+   "project": "lidarr",
+   "repo": "Lidarr/Lidarr",
+   "group": "media",
+   "image": "linuxserver/lidarr"
+  },
+  {
+   "project": "bazarr",
+   "repo": "morpheus65535/bazarr",
+   "group": "media",
+   "image": "linuxserver/bazarr"
+  },
+  {
+   "project": "qbittorrent",
+   "repo": "qbittorrent/qBittorrent",
+   "group": "media",
+   "image": "linuxserver/qbittorrent"
+  },
+  {
+   "project": "transmission",
+   "repo": "transmission/transmission",
+   "group": "media",
+   "image": "linuxserver/transmission"
+  },
+  {
+   "project": "jellyseerr",
+   "repo": "Fallenbagel/jellyseerr",
+   "group": "media",
+   "image": "fallenbagel/jellyseerr"
+  },
+  {
+   "project": "calibre-web",
+   "repo": "janeczku/calibre-web",
+   "group": "media",
+   "image": "linuxserver/calibre-web"
+  },
+  {
+   "project": "komga",
+   "repo": "gotson/komga",
+   "group": "media",
+   "image": "gotson/komga"
+  },
+  {
+   "project": "kavita",
+   "repo": "Kareadita/Kavita",
+   "group": "media",
+   "image": "jvmilazz0/kavita"
+  },
+  {
+   "project": "frigate",
+   "repo": "blakeblackshear/frigate",
+   "group": "apps",
+   "image": "ghcr-only/frigate"
+  },
+  {
+   "project": "node-red",
+   "repo": "node-red/node-red",
+   "group": "apps",
+   "image": "nodered/node-red"
+  },
+  {
+   "project": "mosquitto",
+   "repo": "eclipse-mosquitto/mosquitto",
+   "group": "apps",
+   "official": "eclipse-mosquitto"
+  },
+  {
+   "project": "zigbee2mqtt",
+   "repo": "Koenkk/zigbee2mqtt",
+   "group": "apps",
+   "image": "koenkk/zigbee2mqtt"
+  },
+  {
+   "project": "esphome",
+   "repo": "esphome/esphome",
+   "group": "apps",
+   "image": "esphome/esphome"
+  },
+  {
+   "project": "mealie",
+   "repo": "mealie-recipes/mealie",
+   "group": "apps",
+   "image": "ghcr-only/mealie"
+  },
+  {
+   "project": "firefly-iii",
+   "repo": "firefly-iii/firefly-iii",
+   "group": "apps",
+   "image": "fireflyiii/core"
+  },
+  {
+   "project": "wikijs",
+   "repo": "requarks/wiki",
+   "group": "apps",
+   "image": "requarks/wiki"
+  },
+  {
+   "project": "hedgedoc",
+   "repo": "hedgedoc/hedgedoc",
+   "group": "apps",
+   "image": "linuxserver/hedgedoc"
+  },
+  {
+   "project": "mattermost",
+   "repo": "mattermost/mattermost",
+   "group": "apps",
+   "image": "mattermost/mattermost-team-edition"
+  },
+  {
+   "project": "rocket-chat",
+   "repo": "RocketChat/Rocket.Chat",
+   "group": "apps",
+   "official": "rocket.chat"
+  },
+  {
+   "project": "joomla",
+   "repo": "joomla/joomla-cms",
+   "group": "apps",
+   "official": "joomla"
+  },
+  {
+   "project": "drupal",
+   "repo": null,
+   "group": "apps",
+   "official": "drupal"
+  },
+  {
+   "project": "redmine",
+   "repo": "redmine/redmine",
+   "group": "apps",
+   "official": "redmine"
+  },
+  {
+   "project": "mediawiki",
+   "repo": "wikimedia/mediawiki",
+   "group": "apps",
+   "official": "mediawiki"
+  },
+  {
+   "project": "nocodb",
+   "repo": "nocodb/nocodb",
+   "group": "apps",
+   "image": "nocodb/nocodb"
+  },
+  {
+   "project": "directus",
+   "repo": "directus/directus",
+   "group": "apps",
+   "image": "directus/directus"
+  },
+  {
+   "project": "umami",
+   "repo": "umami-software/umami",
+   "group": "observability",
+   "image": "ghcr-only/umami"
+  },
+  {
+   "project": "plausible",
+   "repo": "plausible/community-edition",
+   "group": "observability",
+   "image": "ghcr-only/plausible"
+  },
+  {
+   "project": "miniflux",
+   "repo": "miniflux/v2",
+   "group": "apps",
+   "image": "miniflux/miniflux"
+  },
+  {
+   "project": "wallabag",
+   "repo": "wallabag/wallabag",
+   "group": "apps",
+   "image": "wallabag/wallabag"
+  },
+  {
+   "project": "linkding",
+   "repo": "sissbruecker/linkding",
+   "group": "apps",
+   "image": "sissbruecker/linkding"
+  },
+  {
+   "project": "searxng",
+   "repo": "searxng/searxng",
+   "group": "apps",
+   "image": "searxng/searxng"
+  },
+  {
+   "project": "changedetection",
+   "repo": "dgtlmoon/changedetection.io",
+   "group": "apps",
+   "image": "dgtlmoon/changedetection.io"
+  },
+  {
+   "project": "homepage",
+   "repo": "gethomepage/homepage",
+   "group": "apps",
+   "image": "ghcr-only/homepage"
+  },
+  {
+   "project": "homarr",
+   "repo": "homarr-labs/homarr",
+   "group": "apps",
+   "image": "ghcr-only/homarr"
+  },
+  {
+   "project": "heimdall",
+   "repo": "linuxserver/Heimdall",
+   "group": "apps",
+   "image": "linuxserver/heimdall"
+  },
+  {
+   "project": "open-webui",
+   "repo": "open-webui/open-webui",
+   "group": "ai-apps",
+   "image": "ghcr-only/open-webui"
+  },
+  {
+   "project": "librechat",
+   "repo": "danny-avila/LibreChat",
+   "group": "ai-apps",
+   "image": "ghcr-only/librechat"
+  },
+  {
+   "project": "text-generation-inference",
+   "repo": "huggingface/text-generation-inference",
+   "group": "ai-local",
+   "image": "ghcr-only/tgi"
+  },
+  {
+   "project": "keycloak",
+   "repo": "keycloak/keycloak",
+   "group": "auth",
+   "image": "keycloak/keycloak"
+  },
+  {
+   "project": "authentik",
+   "repo": "goauthentik/authentik",
+   "group": "auth",
+   "image": "ghcr-only/authentik"
+  },
+  {
+   "project": "zitadel",
+   "repo": "zitadel/zitadel",
+   "group": "auth",
+   "image": "ghcr-only/zitadel"
+  },
+  {
+   "project": "lldap",
+   "repo": "lldap/lldap",
+   "group": "auth",
+   "image": "lldap/lldap"
+  },
+  {
+   "project": "passbolt",
+   "repo": "passbolt/passbolt_api",
+   "group": "auth",
+   "image": "passbolt/passbolt"
+  },
+  {
+   "project": "sonarqube",
+   "repo": "SonarSource/sonarqube",
+   "group": "git-ci",
+   "official": "sonarqube"
+  },
+  {
+   "project": "nexus",
+   "repo": "sonatype/nexus-public",
+   "group": "git-ci",
+   "image": "sonatype/nexus3"
+  },
+  {
+   "project": "drone",
+   "repo": "harness/drone",
+   "group": "git-ci",
+   "image": "drone/drone"
+  },
+  {
+   "project": "gatus",
+   "repo": "TwiN/gatus",
+   "group": "observability",
+   "image": "twinproduction/gatus"
+  },
+  {
+   "project": "healthchecks",
+   "repo": "healthchecks/healthchecks",
+   "group": "observability",
+   "image": "healthchecks/healthchecks"
+  },
+  {
+   "project": "glances",
+   "repo": "nicolargo/glances",
+   "group": "observability",
+   "image": "nicolargo/glances"
+  },
+  {
+   "project": "cadvisor",
+   "repo": "google/cadvisor",
+   "group": "observability",
+   "image": "gcr-only/cadvisor"
+  },
+  {
+   "project": "node-exporter",
+   "repo": "prometheus/node_exporter",
+   "group": "observability",
+   "image": "prom/node-exporter"
+  },
+  {
+   "project": "alertmanager",
+   "repo": "prometheus/alertmanager",
+   "group": "observability",
+   "image": "prom/alertmanager"
+  },
+  {
+   "project": "telegraf",
+   "repo": "influxdata/telegraf",
+   "group": "observability",
+   "official": "telegraf"
+  },
+  {
+   "project": "tempo",
+   "repo": "grafana/tempo",
+   "group": "observability",
+   "image": "grafana/tempo"
+  },
+  {
+   "project": "jaeger",
+   "repo": "jaegertracing/jaeger",
+   "group": "observability",
+   "image": "jaegertracing/all-in-one"
+  },
+  {
+   "project": "otel-collector",
+   "repo": "open-telemetry/opentelemetry-collector-releases",
+   "group": "observability",
+   "image": "otel/opentelemetry-collector-contrib"
+  },
+  {
+   "project": "zabbix",
+   "repo": "zabbix/zabbix",
+   "group": "observability",
+   "image": "zabbix/zabbix-server-pgsql"
+  },
+  {
+   "project": "gotify",
+   "repo": "gotify/server",
+   "group": "observability",
+   "image": "gotify/server"
+  },
+  {
+   "project": "netbox",
+   "repo": "netbox-community/netbox",
+   "group": "network",
+   "image": "netboxcommunity/netbox"
+  },
+  {
+   "project": "docker-mailserver",
+   "repo": "docker-mailserver/docker-mailserver",
+   "group": "apps",
+   "image": "mailserver/docker-mailserver"
+  },
+  {
+   "project": "roundcube",
+   "repo": "roundcube/roundcubemail",
+   "group": "apps",
+   "image": "roundcube/roundcubemail"
+  },
+  {
+   "project": "duplicati",
+   "repo": "duplicati/duplicati",
+   "group": "storage",
+   "image": "duplicati/duplicati"
+  },
+  {
+   "project": "kopia",
+   "repo": "kopia/kopia",
+   "group": "storage",
+   "image": "kopia/kopia"
+  },
+  {
+   "project": "restic-rest-server",
+   "repo": "restic/rest-server",
+   "group": "storage",
+   "image": "restic/rest-server"
+  },
+  {
+   "project": "caddy-docker-proxy",
+   "repo": "lucaslorentz/caddy-docker-proxy",
+   "group": "proxy",
+   "image": "lucaslorentz/caddy-docker-proxy"
+  },
+  {
+   "project": "golang",
+   "repo": null,
+   "group": "runtimes",
+   "official": "golang"
+  },
+  {
+   "project": "ruby",
+   "repo": null,
+   "group": "runtimes",
+   "official": "ruby"
+  },
+  {
+   "project": "rust",
+   "repo": null,
+   "group": "runtimes",
+   "official": "rust"
+  },
+  {
+   "project": "eclipse-temurin",
+   "repo": null,
+   "group": "runtimes",
+   "official": "eclipse-temurin"
+  },
+  {
+   "project": "tomcat",
+   "repo": null,
+   "group": "runtimes",
+   "official": "tomcat"
+  },
+  {
+   "project": "alpine",
+   "repo": null,
+   "group": "base",
+   "official": "alpine"
+  },
+  {
+   "project": "debian",
+   "repo": null,
+   "group": "base",
+   "official": "debian"
+  },
+  {
+   "project": "ubuntu",
+   "repo": null,
+   "group": "base",
+   "official": "ubuntu"
+  }
+ ],
+ "eol_products": [
+  "postgresql",
+  "mysql",
+  "mariadb",
+  "redis",
+  "valkey",
+  "mongodb",
+  "nginx",
+  "docker-engine",
+  "php",
+  "python",
+  "nodejs",
+  "wordpress",
+  "nextcloud",
+  "gitlab",
+  "grafana",
+  "traefik",
+  "elasticsearch",
+  "opensearch",
+  "rabbitmq",
+  "kubernetes",
+  "alpine-linux",
+  "debian",
+  "ubuntu",
+  "jenkins",
+  "influxdb",
+  "caddy",
+  "haproxy",
+  "keycloak",
+  "hashicorp-vault",
+  "prometheus",
+  "containerd",
+  "podman",
+  "apache-http-server"
+ ]
+}

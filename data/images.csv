@@ -1,0 +1,188 @@
+project,image,group,source,jumps,has_latest,latest_same_as,pull_count,archived
+caddy,library/caddy,proxy,official,0,True,2.11.9 2.11 2,808421693,False
+traefik,library/traefik,proxy,official,0,True,v3.8 v3 salers 3.8,3640263627,False
+nginx,library/nginx,proxy,official,0,True,trixie mainline-trixie mainline 1.31-trixie,13738918847,False
+nginx-proxy-manager,jc21/nginx-proxy-manager,proxy,github,0,True,2 2.17.1,312235790,False
+haproxy,library/haproxy,proxy,official,0,True,trixie 3.5.0-trixie 3.5.0 3.5-trixie,1145207897,False
+cloudflared,cloudflare/cloudflared,proxy,calendar,0,True,2052-73fc76dfd2d2 2052-73fc76d 2026.12.2,286291775,False
+crowdsec,crowdsecurity/crowdsec,proxy,github,0,True,v1.8.3,33016403,False
+vaultwarden,vaultwarden/server,auth,github,0,True,1.37.5,380728303,False
+vault,hashicorp/vault,auth,github,1,True,2.2 2.2.2,322363661,False
+openbao,openbao/openbao,auth,github,0,True,2.7.4 2.7 2,8724889,False
+authelia,authelia/authelia,auth,github,0,True,4 4.39 4.39.28,90104553,False
+netbird,netbirdio/netbird,network,github,0,True,0.85.2,9290290,False
+headscale,headscale/headscale,network,github,0,True,,8469220,False
+tailscale,tailscale/tailscale,network,github,0,True,stable v1.104.7 v1.104,211729652,False
+pi-hole,pihole/pihole,network,calendar,0,True,2026.11.0,1018197459,False
+adguard-home,adguard/adguardhome,network,github,1,True,v1.0.2,215526761,False
+postgresql,library/postgres,database,official,1,True,trixie 19.0-trixie 19.0 19-trixie,13341402387,
+mariadb,library/mariadb,database,official,1,True,resolute 13.1.2-resolute 13.1.2 13.1-resolute,3319061644,
+mysql,library/mysql,database,official,1,True,oraclelinux9 oracle innovation-oraclelinux9 innovation-oracle,5371594205,
+redis,library/redis,database,official,0,True,trixie 8.12.2-trixie 8.12.2 8.12-trixie,11988994034,False
+valkey,valkey/valkey,database,github,0,True,trixie 9-trixie 9.2-trixie 9.2.2-trixie,489535370,False
+mongodb,library/mongo,database,official,1,True,9.0.9 9.0 9,4982081941,False
+elasticsearch,library/elasticsearch,database,official,0,False,,996612010,False
+opensearch,opensearchproject/opensearch,database,github,0,True,3 3.10.1,242302993,False
+influxdb,library/influxdb,database,official,0,True,2.10.3 2.10 2,1126690439,False
+clickhouse,clickhouse/clickhouse-server,database,calendar,0,True,26.11.20 26.11.20.21,399890612,False
+rabbitmq,library/rabbitmq,database,official,0,True,4.4.2 4.4 4,3954658122,False
+timescaledb,timescale/timescaledb,database,github,0,False,,153723893,False
+qdrant,qdrant/qdrant,database,github,0,True,v1 v1.20 v1.20.4,66538941,False
+minio,minio/minio,storage,github,0,False,,,True
+bitnami-minio,bitnami/minio,storage,none,0,False,,58106365,
+bitnami-postgresql,bitnami/postgresql,storage,none,0,True,,3768605092,
+bitnami-redis,bitnami/redis,storage,none,0,True,,3347874257,
+rustfs,rustfs/rustfs,storage,github,0,True,1.0.7,34821166,False
+syncthing,syncthing/syncthing,storage,github,0,True,2.2 2.2.0 2,157153042,False
+nextcloud,library/nextcloud,storage,official,3,True,stable-apache stable production-apache production,1054844945,False
+collabora,collabora/code,storage,calendar,0,True,26.04.6.2.1,128278703,False
+ollama,ollama/ollama,ai-local,github,0,True,0.40.23,214859996,False
+vllm,vllm/vllm-openai,ai-local,github,0,True,v0.35.0,49811786,False
+localai,localai/localai,ai-local,github,2,True,,12107283,False
+anythingllm,mintplexlabs/anythingllm,ai-apps,github,0,True,master,5632673,False
+dify,langgenius/dify-api,ai-apps,github,0,True,,27347552,False
+flowise,flowiseai/flowise,ai-apps,github,0,True,,7734488,True
+n8n,n8nio/n8n,ai-apps,github,1,True,stable 3.6.6-6bea05e 3.6.6,301742905,False
+langfuse,langfuse/langfuse,ai-apps,github,1,True,4.101 4 sha-4abee97 4.101.0,24608267,False
+gitea,gitea/gitea,git-ci,github,1,True,28.4 28 28.4.0,400973137,False
+gitlab,gitlab/gitlab-ce,git-ci,github,0,True,rc 19.7.0-ce.0,394489260,False
+woodpecker,woodpeckerci/woodpecker-server,git-ci,github,0,True,,4036775,False
+jenkins,jenkins/jenkins,git-ci,github,0,True,2.595-1 2.595 latest-jdk21 jdk21,5017453312,False
+harbor,goharbor/harbor-core,git-ci,github,0,False,,31628046,False
+renovate,renovate/renovate,git-ci,github,2,True,45.40 45 45.40.4,1484845381,False
+docker-engine,library/docker,containers,official,0,True,dind 29.10.2-dind-alpine3.25 29.10.2-dind 29.10.2-alpine3.25,3721587275,False
+docker-registry,library/registry,containers,official,0,True,3.1.4 3.1 3,1810612814,False
+watchtower,containrrr/watchtower,containers,github,0,True,1.7.1,8258291166,True
+portainer,portainer/portainer-ce,containers,github,0,True,lts sts 2.45.6,1620152225,False
+dockge,louislam/dockge,containers,github,0,True,beta 1.5.0 1,39520018,False
+dokploy,dokploy/dokploy,containers,github,0,True,v0.31.12,17429600,False
+k3s,rancher/k3s,containers,github,0,True,,82400613,False
+grafana,grafana/grafana,observability,github,1,True,13.4 13.4.0,5429765782,False
+prometheus,prom/prometheus,observability,github,0,True,v3 v3-busybox latest-busybox v3.17.0,2068478728,False
+loki,grafana/loki,observability,github,0,True,,4845023181,False
+uptime-kuma,louislam/uptime-kuma,observability,github,0,True,1,219138623,False
+netdata,netdata/netdata,observability,github,0,True,edge-0 edge,535298947,False
+beszel,henrygd/beszel,observability,github,0,True,edge 0 0.21 0.21.2,33892252,False
+dozzle,amir20/dozzle,observability,github,3,True,v11 v11.6 v11.6.3,377068320,False
+matomo,library/matomo,observability,official,1,True,apache 6.0-apache 6.0 6-apache,142026493,False
+ntfy,binwiederhier/ntfy,observability,github,0,True,v2.38 v2 v2.38.4,35185005,False
+jellyfin,jellyfin/jellyfin,media,github,1,True,12 12.4 12.4.20261026-211555,494921447,False
+plex,plexinc/pms-docker,media,none,0,True,1.43.6.11212-fa660d0cd,934796315,
+radarr,linuxserver/radarr,media,github,1,True,7.0.3 version-7.0.3.10918 7.0.3.10918-ls331,2379805193,False
+sonarr,linuxserver/sonarr,media,github,0,True,4.0.20 version-4.0.20.3014 4.0.20.3014-ls9,2360853588,False
+prowlarr,linuxserver/prowlarr,media,github,1,True,3.1.0 version-3.1.0.5799 3.1.0.5799-ls173,48069211,False
+navidrome,deluan/navidrome,media,github,0,True,0.65.0,69465538,False
+audiobookshelf,advplyr/audiobookshelf,media,github,0,True,2.39.0,6945695,False
+home-assistant,homeassistant/home-assistant,apps,calendar,0,True,stable rc beta 2026.12,814722847,False
+wordpress,library/wordpress,apps,official,1,True,php8.3-apache php8.3 apache 7.2.0-php8.3-apache,1524186849,False
+ghost,library/ghost,apps,official,0,True,bookworm 6.84.1-bookworm 6.84.1 6.84-bookworm,384511719,False
+bookstack,linuxserver/bookstack,apps,calendar,0,True,26.12.1 version-v26.12.1 v26.12.1-ls306,75548128,False
+outline,outlinewiki/outline,apps,github,0,True,1.13.0 1.13,18446039,False
+freshrss,freshrss/freshrss,apps,github,0,True,1 1.31.0,43348081,False
+synapse,matrixdotorg/synapse,apps,github,0,True,sha-9a0ba17,71081096,False
+listmonk,listmonk/listmonk,apps,github,1,True,v6.2.0,8835599,False
+odoo,library/odoo,apps,official,1,True,20.0-20261215 20.0 20,59446962,False
+stalwart,stalwartlabs/stalwart,apps,github,1,True,v1.3.1 v1 v1.3,4796007,False
+python,library/python,runtimes,official,0,True,3 3.15.3 3.15,9946057222,
+nodejs,library/node,runtimes,official,1,True,trixie lts-trixie lts-lithium lts,7761446980,
+php,library/php,runtimes,official,0,True,,1436879446,
+httpd,library/httpd,proxy,official,0,True,trixie 2.4.72-trixie 2.4.72 2.4-trixie,4770666791,False
+varnish,library/varnish,proxy,official,1,True,stable fresh 9.1.1-1 9.1.1,23372425,True
+kong,library/kong,proxy,official,0,True,ubuntu 3.9.5-ubuntu 3.9.5 3.9-ubuntu,367071052,False
+wg-easy,ghcr-only/wg-easy,network,github,0,,,,False
+memcached,library/memcached,database,official,0,True,trixie 1.6.47-trixie 1.6.47 1.6-trixie,13474786996,False
+couchdb,library/couchdb,database,official,0,True,3.5.4 3.5 3,210976251,False
+neo4j,library/neo4j,database,calendar,0,True,trixie community-trixie community 2026.11.0-trixie,338497927,False
+cassandra,library/cassandra,database,official,0,True,trixie 5.0.9-trixie 5.0.9 5.0-trixie,280069266,False
+percona,library/percona,database,official,0,True,,244776131,
+nats,library/nats,database,official,0,True,2.15.4 2.15 2,276380023,False
+solr,library/solr,database,official,1,True,10.1.0 10.1 10,360234330,False
+zookeeper,library/zookeeper,database,official,0,True,3.10.0-jre-17 3.10.0 3.10-jre-17 3.10,363719421,False
+meilisearch,getmeili/meilisearch,database,github,0,True,v1.60.2 v1 v1.60,74669755,False
+typesense,typesense/typesense,database,github,1,False,,36221560,False
+weaviate,semitechnologies/weaviate,database,github,0,True,,36110921,False
+chroma,chromadb/chroma,database,github,0,True,,9882152,False
+milvus,milvusdb/milvus,database,github,1,True,v3.0.8,81376059,False
+adminer,library/adminer,database,official,1,True,standalone 6-standalone 6,415468167,False
+phpmyadmin,library/phpmyadmin,database,official,0,True,apache 5.2.3-apache 5.2.3 5.2-apache,104545409,False
+pgadmin,dpage/pgadmin4,database,github,0,True,9.20.0 9.20 9 2026-12-08,461302012,False
+mongo-express,library/mongo-express,database,official,0,True,1.0.2-18-alpine3.18 1.0.2-18 1.0.2 1.0-18-alpine3.18,279412784,False
+seaweedfs,chrislusf/seaweedfs,storage,github,0,True,4.58,56827009,False
+seafile,seafileltd/seafile-mc,storage,github,0,True,,21054558,False
+filebrowser,filebrowser/filebrowser,storage,github,0,True,v2 v2.63.23,207765464,True
+immich,ghcr-only/immich,media,github,1,,,,False
+photoprism,photoprism/photoprism,media,github,0,True,ubuntu 261029,85971909,False
+paperless-ngx,paperlessngx/paperless-ngx,apps,github,1,True,3.6 3.6.2,43117431,False
+lidarr,linuxserver/lidarr,media,github,0,True,3.1.6 version-3.1.6.5079 3.1.6.5079-ls53,571409306,False
+bazarr,linuxserver/bazarr,media,github,0,True,1.6.3 version-v1.6.3 v1.6.3-ls377,480270527,False
+qbittorrent,linuxserver/qbittorrent,media,github,0,True,5.3.1 version-5.3.1_v2.1.3 5.3.1_v2.1.3-ls494,351265111,False
+transmission,linuxserver/transmission,media,github,0,True,4.1.5 version-4.1.5-r0 4.1.5-r0-ls376,539370980,False
+jellyseerr,fallenbagel/jellyseerr,media,github,1,True,2 2.7 2.7.3-deprecated,43118139,False
+calibre-web,linuxserver/calibre-web,media,github,0,True,0.6.28 version-0.6.28 0.6.28-ls414,204108373,False
+komga,gotson/komga,media,github,0,True,1.x 1.30.3,48763428,False
+kavita,jvmilazz0/kavita,media,github,0,True,nightly-0.9.2.0 nightly 0.9.2.0,14438353,False
+frigate,ghcr-only/frigate,apps,github,0,,,,False
+node-red,nodered/node-red,apps,github,1,True,latest-24 5 5.0 5.0.11,331726506,False
+mosquitto,library/eclipse-mosquitto,apps,official,0,True,alpine 2.1.4-alpine 2.1-alpine 2,706483257,False
+zigbee2mqtt,koenkk/zigbee2mqtt,apps,github,0,True,2 2.14 2.14.4,132987127,False
+esphome,esphome/esphome,apps,calendar,0,True,2026.12 stable beta 2026.12.1,72689610,False
+mealie,ghcr-only/mealie,apps,github,0,,,,False
+firefly-iii,fireflyiii/core,apps,github,0,True,version-6.7.21 version-6.7 version-6,33580942,False
+wikijs,requarks/wiki,apps,github,1,True,,120751374,False
+hedgedoc,linuxserver/hedgedoc,apps,github,0,True,1.12.3 version-1.12.3 1.12.3-ls219,618973,False
+mattermost,mattermost/mattermost-team-edition,apps,github,1,True,12.2 release-12.2 12.2.1,72095377,False
+rocket-chat,library/rocket.chat,apps,official,2,True,9.1.0 9.1,77497257,False
+joomla,library/joomla,apps,official,0,True,php8.4-apache php8.4 apache 6.2.2-php8.4-apache,89627933,False
+drupal,library/drupal,apps,official,1,True,php8.5-apache-trixie php8.5-apache php8.5 apache-trixie,213104457,
+redmine,library/redmine,apps,official,1,True,trixie 7.0-trixie 7.0 7-trixie,76456123,False
+mediawiki,library/mediawiki,apps,official,0,True,stable lts 1.47.1 1.47,50870706,False
+nocodb,nocodb/nocodb,apps,calendar,0,True,2026.11.0,24311071,False
+directus,directus/directus,apps,github,1,True,12 12.7 12.7.0,51972143,False
+umami,ghcr-only/umami,observability,github,0,,,,False
+plausible,ghcr-only/plausible,observability,github,0,,,,False
+miniflux,miniflux/miniflux,apps,github,0,True,2.3.6,36851218,False
+wallabag,wallabag/wallabag,apps,github,0,True,2 2.6 2.6.19,69902955,False
+linkding,sissbruecker/linkding,apps,github,0,True,1.47.0,11475030,False
+searxng,searxng/searxng,apps,github,0,True,2026.12.16-8394d4f5b,135116949,False
+changedetection,dgtlmoon/changedetection.io,apps,github,0,True,0 0.71 0.71.4,12470766,False
+homepage,ghcr-only/homepage,apps,github,1,,,,False
+homarr,ghcr-only/homarr,apps,github,1,,,,False
+heimdall,linuxserver/heimdall,apps,github,0,True,2.8.5 version-v2.8.5 v2.8.5-ls377,589589990,False
+open-webui,ghcr-only/open-webui,ai-apps,github,0,,,,False
+librechat,ghcr-only/librechat,ai-apps,github,0,,,,False
+text-generation-inference,ghcr-only/tgi,ai-local,github,0,,,,True
+keycloak,keycloak/keycloak,auth,github,0,True,26.8 26.8.3-0 26.8.3,21344952,False
+authentik,ghcr-only/authentik,auth,calendar,0,,,,False
+zitadel,ghcr-only/zitadel,auth,github,0,,,,False
+lldap,lldap/lldap,auth,github,0,True,2026-12-05 2026-12-05-alpine latest-alpine,6914524,False
+passbolt,passbolt/passbolt,auth,github,0,True,5.19.0-1-ce latest-ce,30242809,False
+sonarqube,library/sonarqube,git-ci,calendar,0,True,community 26.12.0.136340-community,1233821219,False
+nexus,sonatype/nexus3,git-ci,github,0,True,3.99.2 3.99.2-alpine,206054418,False
+drone,drone/drone,git-ci,github,0,True,,188685792,False
+gatus,twinproduction/gatus,observability,github,0,True,,62932516,False
+healthchecks,healthchecks/healthchecks,observability,github,2,True,v5.1,3253195,False
+glances,nicolargo/glances,observability,github,1,True,,132269697,False
+cadvisor,gcr-only/cadvisor,observability,github,0,,,,False
+node-exporter,prom/node-exporter,observability,github,0,True,v1 v1-busybox latest-busybox v1.13.1,4039389836,False
+alertmanager,prom/alertmanager,observability,github,0,True,v0 v0.35.1,497826213,False
+telegraf,library/telegraf,observability,official,0,True,1.41.0 1.41,652383076,False
+tempo,grafana/tempo,observability,github,1,True,,121224575,False
+jaeger,jaegertracing/all-in-one,observability,github,0,True,1.76.0,784996106,False
+otel-collector,otel/opentelemetry-collector-contrib,observability,github,0,True,0.167.0,1470275702,False
+zabbix,zabbix/zabbix-server-pgsql,observability,github,0,True,alpine-latest 8.0-alpine-latest alpine-8.0-latest,25412375,False
+gotify,gotify/server,observability,github,1,True,3 3.2 3.2.0,49941087,False
+netbox,netboxcommunity/netbox,network,github,0,True,latest-5.1.2 v4.7-5.1.2 v4.7 v4.7.7-5.1.2,63041259,False
+docker-mailserver,mailserver/docker-mailserver,apps,github,2,True,17.0.0-r10 17.0.0 17.0 17,12928539,False
+roundcube,roundcube/roundcubemail,apps,github,0,True,latest-apache 1.7.x-apache 1.7.7-apache,24304517,False
+duplicati,duplicati/duplicati,storage,github,0,True,2.4.1.2 2.4.1.2-stable stable,17269327,False
+kopia,kopia/kopia,storage,github,0,True,0.23 testing 0.23.1,8393126,False
+restic-rest-server,restic/rest-server,storage,github,0,True,0.15.0,5234434,False
+caddy-docker-proxy,lucaslorentz/caddy-docker-proxy,proxy,github,0,True,2.13 2.13.1,13593874,False
+golang,library/golang,runtimes,official,0,True,1.27.5 1.27 1,2858832181,
+ruby,library/ruby,runtimes,official,0,True,trixie 4.0.10-trixie 4.0.10 4.0-trixie,1609767093,
+rust,library/rust,runtimes,official,0,True,trixie 1.100.1-trixie 1.100.1 1.100-trixie,201470818,
+eclipse-temurin,library/eclipse-temurin,runtimes,official,0,True,,417449589,
+tomcat,library/tomcat,runtimes,official,0,True,,837472974,
+alpine,library/alpine,base,official,0,True,3.25.1 3.25 3,12732407565,
+debian,library/debian,base,official,0,True,trixie-20261123 trixie 13.8 13,1871102053,
+ubuntu,library/ubuntu,base,calendar,0,True,resolute-20261123 resolute 26.04,10266903728,

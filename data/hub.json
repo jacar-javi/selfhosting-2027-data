@@ -1,0 +1,2734 @@
+{
+ "collected_at": "2026-12-17T23:32:45Z",
+ "data": {
+  "library/caddy": {
+   "exists": true,
+   "pull_count": 808421693,
+   "registered": "2020-04-14T00:52:20.768622Z",
+   "last_updated": "2026-12-13T14:52:50.517214Z",
+   "tags": 630,
+   "latest": {
+    "digest": "sha256:ba5419d52b77fc3e52d78418342ed27f009d9d36dbae790d12a5dfbbde1b4ab7",
+    "pushed": "2026-12-11T02:53:43.753893Z",
+    "same_digest": [
+     "2.11.9",
+     "2.11",
+     "2"
+    ]
+   }
+  },
+  "library/traefik": {
+   "exists": true,
+   "pull_count": 3640263627,
+   "registered": "2016-04-06T18:20:12.627239Z",
+   "last_updated": "2026-12-17T23:12:51.333665Z",
+   "tags": 2896,
+   "latest": {
+    "digest": "sha256:1701c98c915dcfb1e7b38d2aac9b0ac9e0383c7f6fbc5a41bea5a8b5bef183ec",
+    "pushed": "2026-12-17T23:11:11.670261Z",
+    "same_digest": [
+     "v3.8",
+     "v3",
+     "salers",
+     "3.8",
+     "3"
+    ]
+   }
+  },
+  "library/nginx": {
+   "exists": true,
+   "pull_count": 13738918847,
+   "registered": "2014-06-05T19:14:45Z",
+   "last_updated": "2026-12-14T19:52:22.854967Z",
+   "tags": 1465,
+   "latest": {
+    "digest": "sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195d",
+    "pushed": "2026-12-09T22:57:09.653933Z",
+    "same_digest": [
+     "trixie",
+     "mainline-trixie",
+     "mainline",
+     "1.31-trixie",
+     "1.31"
+    ]
+   }
+  },
+  "jc21/nginx-proxy-manager": {
+   "exists": true,
+   "pull_count": 312235790,
+   "registered": "2017-12-11T08:26:12.228641Z",
+   "last_updated": "2026-12-10T22:19:43.7344Z",
+   "tags": 71,
+   "latest": {
+    "digest": "sha256:d2af7b6fd844a03d20a4db93d0ec78391d66a87d71682ea84865bbb2493ad7de",
+    "pushed": "2026-12-10T22:19:43.214485Z",
+    "same_digest": [
+     "2",
+     "2.17.1"
+    ]
+   }
+  },
+  "library/haproxy": {
+   "exists": true,
+   "pull_count": 1145207897,
+   "registered": "2014-12-29T23:15:01.619972Z",
+   "last_updated": "2026-12-17T20:56:39.707945Z",
+   "tags": 2559,
+   "latest": {
+    "digest": "sha256:963e56e93ee970ee2d1c88fe32664d274259e3b21ade20c3a87f98a30f410290",
+    "pushed": "2026-12-03T05:57:04.840491Z",
+    "same_digest": [
+     "trixie",
+     "3.5.0-trixie",
+     "3.5.0",
+     "3.5-trixie",
+     "3.5"
+    ]
+   }
+  },
+  "cloudflare/cloudflared": {
+   "exists": true,
+   "pull_count": 286291775,
+   "registered": "2020-06-25T19:25:55.975384Z",
+   "last_updated": "2026-12-17T17:34:48.014102Z",
+   "tags": 1636,
+   "latest": {
+    "digest": "sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4",
+    "pushed": "2026-12-17T17:34:35.843475Z",
+    "same_digest": [
+     "2052-73fc76dfd2d2",
+     "2052-73fc76d",
+     "2026.12.2"
+    ]
+   }
+  },
+  "crowdsecurity/crowdsec": {
+   "exists": true,
+   "pull_count": 33016403,
+   "registered": "2020-12-03T11:29:32.13888Z",
+   "last_updated": "2026-12-15T15:06:47.956851Z",
+   "tags": 356,
+   "latest": {
+    "digest": "sha256:37c8e8120838a18e1e27e1cd175764018143121972f3934ae801129fcc3c3c42",
+    "pushed": "2026-12-08T13:09:26.865713Z",
+    "same_digest": [
+     "v1.8.3"
+    ]
+   }
+  },
+  "vaultwarden/server": {
+   "exists": true,
+   "pull_count": 380728303,
+   "registered": "2021-04-15T15:35:25.484917Z",
+   "last_updated": "2026-12-13T17:33:13.306905Z",
+   "tags": 309,
+   "latest": {
+    "digest": "sha256:4fe17f415f90087377d37c755e0ea3cf189dcc6794e49cdd2a9adbb4937d9e1f",
+    "pushed": "2026-11-01T22:14:24.765498Z",
+    "same_digest": [
+     "1.37.5"
+    ]
+   }
+  },
+  "hashicorp/vault": {
+   "exists": true,
+   "pull_count": 322363661,
+   "registered": "2016-07-05T20:56:05.088603Z",
+   "last_updated": "2026-11-12T00:16:05.007475Z",
+   "tags": 217,
+   "latest": {
+    "digest": "sha256:dfa48c2fa2b0099ccb47681ec5c4804bf5aec9d6879ecfee07ad4b92a5427ad6",
+    "pushed": "2026-11-12T00:14:13.373295Z",
+    "same_digest": [
+     "2.2",
+     "2.2.2"
+    ]
+   }
+  },
+  "openbao/openbao": {
+   "exists": true,
+   "pull_count": 8724889,
+   "registered": "2024-05-29T14:20:30.400344Z",
+   "last_updated": "2026-12-17T21:29:06.625032Z",
+   "tags": 340,
+   "latest": {
+    "digest": "sha256:6e7c059d654591ae0bc342e9d86d7f8e8c63ecc3353d1b7ea9087da302969908",
+    "pushed": "2026-12-17T21:28:10.070546Z",
+    "same_digest": [
+     "2.7.4",
+     "2.7",
+     "2"
+    ]
+   }
+  },
+  "authelia/authelia": {
+   "exists": true,
+   "pull_count": 90104553,
+   "registered": "2019-12-09T23:07:49.266515Z",
+   "last_updated": "2026-12-17T23:26:22.320362Z",
+   "tags": 291,
+   "latest": {
+    "digest": "sha256:bd97cff4fcbf715b5ff1f9ae286afbe6033afce385302520b0368122d43a6f54",
+    "pushed": "2026-09-17T12:14:13.970475Z",
+    "same_digest": [
+     "4",
+     "4.39",
+     "4.39.28"
+    ]
+   }
+  },
+  "netbirdio/netbird": {
+   "exists": true,
+   "pull_count": 9290290,
+   "registered": "2022-05-15T13:23:02.486239Z",
+   "last_updated": "2026-12-17T18:34:27.495747Z",
+   "tags": 1940,
+   "latest": {
+    "digest": "sha256:51e03e12652d24976bdb6655fc5acb9434700d8db109a54d6cdd3c7d7ae217c2",
+    "pushed": "2026-12-17T18:34:25.841133Z",
+    "same_digest": [
+     "0.85.2"
+    ]
+   }
+  },
+  "headscale/headscale": {
+   "exists": true,
+   "pull_count": 8469220,
+   "registered": "2021-09-13T21:04:40.904892Z",
+   "last_updated": "2026-12-16T21:40:20.367309Z",
+   "tags": 1963,
+   "latest": {
+    "digest": "sha256:f549a444481d7ab0ad8b506a7ee43cadb00001a20fbaec34b56f8ccb136735e0",
+    "pushed": "2026-11-26T16:11:48.258422Z",
+    "same_digest": []
+   }
+  },
+  "tailscale/tailscale": {
+   "exists": true,
+   "pull_count": 211729652,
+   "registered": "2020-04-14T01:15:41.691297Z",
+   "last_updated": "2026-12-15T04:36:19.928772Z",
+   "tags": 588,
+   "latest": {
+    "digest": "sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4",
+    "pushed": "2026-11-12T23:03:25.468412Z",
+    "same_digest": [
+     "stable",
+     "v1.104.7",
+     "v1.104"
+    ]
+   }
+  },
+  "pihole/pihole": {
+   "exists": true,
+   "pull_count": 1018197459,
+   "registered": "2018-07-19T23:10:16.671603Z",
+   "last_updated": "2026-12-17T05:03:24.69881Z",
+   "tags": 135,
+   "latest": {
+    "digest": "sha256:66c798d79a95c2691f280329c3611dba1746117c61c9f331907ca35a06a52778",
+    "pushed": "2026-11-11T19:40:57.460944Z",
+    "same_digest": [
+     "2026.11.0"
+    ]
+   }
+  },
+  "adguard/adguardhome": {
+   "exists": true,
+   "pull_count": 215526761,
+   "registered": "2019-01-28T09:00:16.866791Z",
+   "last_updated": "2026-12-17T13:54:01.603847Z",
+   "tags": 345,
+   "latest": {
+    "digest": "sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152",
+    "pushed": "2026-12-07T16:01:30.540038Z",
+    "same_digest": [
+     "v1.0.2"
+    ]
+   }
+  },
+  "library/postgres": {
+   "exists": true,
+   "pull_count": 13341402387,
+   "registered": "2014-06-05T20:01:35Z",
+   "last_updated": "2026-12-17T22:07:21.649674Z",
+   "tags": 1492,
+   "latest": {
+    "digest": "sha256:ffa9a6909478743bc0d0ad74a0540bba05b2986730665aa4ad8b092ec0422553",
+    "pushed": "2026-12-16T04:17:42.573733Z",
+    "same_digest": [
+     "trixie",
+     "19.0-trixie",
+     "19.0",
+     "19-trixie",
+     "19"
+    ]
+   }
+  },
+  "library/mariadb": {
+   "exists": true,
+   "pull_count": 3319061644,
+   "registered": "2014-11-25T23:08:03.441528Z",
+   "last_updated": "2026-12-16T08:37:14.223301Z",
+   "tags": 991,
+   "latest": {
+    "digest": "sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c",
+    "pushed": "2026-12-02T08:38:08.878679Z",
+    "same_digest": [
+     "resolute",
+     "13.1.2-resolute",
+     "13.1.2",
+     "13.1-resolute",
+     "13.1",
+     "13-resolute",
+     "13"
+    ]
+   }
+  },
+  "library/mysql": {
+   "exists": true,
+   "pull_count": 5371594205,
+   "registered": "2014-06-05T19:41:56Z",
+   "last_updated": "2026-12-15T02:03:55.046903Z",
+   "tags": 405,
+   "latest": {
+    "digest": "sha256:b2d806b60b499a55279a781a292f057263190c4a769e81cd18af013b31ebee92",
+    "pushed": "2026-12-15T02:03:44.700194Z",
+    "same_digest": [
+     "oraclelinux9",
+     "oracle",
+     "innovation-oraclelinux9",
+     "innovation-oracle",
+     "innovation",
+     "26.10.0.1-oraclelinux9",
+     "26.10.0.1-oracle",
+     "26.10.0.1",
+     "26.10.0-oraclelinux9",
+     "26.10.0-oracle",
+     "26.10.0",
+     "26.10-oraclelinux9",
+     "26.10-oracle",
+     "26.10",
+     "26-oraclelinux9",
+     "26-oracle",
+     "26"
+    ]
+   }
+  },
+  "library/redis": {
+   "exists": true,
+   "pull_count": 11988994034,
+   "registered": "2014-06-05T20:04:50Z",
+   "last_updated": "2026-12-11T06:06:50.341099Z",
+   "tags": 1296,
+   "latest": {
+    "digest": "sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030",
+    "pushed": "2026-12-11T00:06:09.80492Z",
+    "same_digest": [
+     "trixie",
+     "8.12.2-trixie",
+     "8.12.2",
+     "8.12-trixie",
+     "8.12",
+     "8-trixie",
+     "8"
+    ]
+   }
+  },
+  "valkey/valkey": {
+   "exists": true,
+   "pull_count": 489535370,
+   "registered": "2024-04-02T22:04:07.266977Z",
+   "last_updated": "2026-12-17T02:20:53.305903Z",
+   "tags": 392,
+   "latest": {
+    "digest": "sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91",
+    "pushed": "2026-12-09T06:29:46.330403Z",
+    "same_digest": [
+     "trixie",
+     "9-trixie",
+     "9.2-trixie",
+     "9.2.2-trixie",
+     "9",
+     "9.2",
+     "9.2.2"
+    ]
+   }
+  },
+  "library/mongo": {
+   "exists": true,
+   "pull_count": 4982081941,
+   "registered": "2014-06-06T21:51:06Z",
+   "last_updated": "2026-12-16T06:08:14.360191Z",
+   "tags": 3757,
+   "latest": {
+    "digest": "sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5",
+    "pushed": "2026-12-11T03:09:58.730446Z",
+    "same_digest": [
+     "9.0.9",
+     "9.0",
+     "9"
+    ]
+   }
+  },
+  "library/elasticsearch": {
+   "exists": true,
+   "pull_count": 996612010,
+   "registered": "2015-02-06T18:31:40.822107Z",
+   "last_updated": "2026-12-17T20:25:22.885544Z",
+   "tags": 419,
+   "latest": null
+  },
+  "opensearchproject/opensearch": {
+   "exists": true,
+   "pull_count": 242302993,
+   "registered": "2021-05-12T23:52:12.169828Z",
+   "last_updated": "2026-12-16T00:23:46.969236Z",
+   "tags": 86,
+   "latest": {
+    "digest": "sha256:e4376b22e50c281676aba06a35eefcb28c6481d956ac751c71f2a4551eb4a108",
+    "pushed": "2026-12-15T20:14:00.668422Z",
+    "same_digest": [
+     "3",
+     "3.10.1"
+    ]
+   }
+  },
+  "library/influxdb": {
+   "exists": true,
+   "pull_count": 1126690439,
+   "registered": "2016-05-12T16:48:37.189201Z",
+   "last_updated": "2026-12-16T07:21:02.665467Z",
+   "tags": 712,
+   "latest": {
+    "digest": "sha256:93e3e123c9253a72b57fa67f9bef24ed2705969fee860bbd72623f8750cc87df",
+    "pushed": "2026-12-08T22:22:03.197401Z",
+    "same_digest": [
+     "2.10.3",
+     "2.10",
+     "2"
+    ]
+   }
+  },
+  "clickhouse/clickhouse-server": {
+   "exists": true,
+   "pull_count": 399890612,
+   "registered": "2020-07-09T13:04:17.157354Z",
+   "last_updated": "2026-12-17T23:12:27.750713Z",
+   "tags": 4033,
+   "latest": {
+    "digest": "sha256:666c801aabe54c2a19be800cd569cc30f5d879fc367e11c2be16e684dbe440a9",
+    "pushed": "2026-12-14T14:37:19.24507Z",
+    "same_digest": [
+     "26.11.20",
+     "26.11.20.21"
+    ]
+   }
+  },
+  "library/rabbitmq": {
+   "exists": true,
+   "pull_count": 3954658122,
+   "registered": "2015-01-01T01:17:57.453727Z",
+   "last_updated": "2026-12-16T14:53:01.830475Z",
+   "tags": 1470,
+   "latest": {
+    "digest": "sha256:adbc4978c0a963c7318bae4ba862473c9ed50d0383c647d27ee22de5af5e13e8",
+    "pushed": "2026-12-14T23:55:44.308692Z",
+    "same_digest": [
+     "4.4.2",
+     "4.4",
+     "4"
+    ]
+   }
+  },
+  "timescale/timescaledb": {
+   "exists": true,
+   "pull_count": 153723893,
+   "registered": "2017-04-03T21:13:23.888207Z",
+   "last_updated": "2026-12-10T17:52:54.736894Z",
+   "tags": 1218,
+   "latest": null
+  },
+  "qdrant/qdrant": {
+   "exists": true,
+   "pull_count": 66538941,
+   "registered": "2022-02-03T14:29:14.610382Z",
+   "last_updated": "2026-12-17T23:28:36.331636Z",
+   "tags": 470,
+   "latest": {
+    "digest": "sha256:82ffd84c4e2fff9634e7d2ef1e48c17f397585e0f96e6d90362b95c89d8e6439",
+    "pushed": "2026-12-15T12:20:34.784329Z",
+    "same_digest": [
+     "v1",
+     "v1.20",
+     "v1.20.4"
+    ]
+   }
+  },
+  "minio/minio": {
+   "exists": false,
+   "pull_count": null,
+   "registered": null,
+   "last_updated": null,
+   "tags": null,
+   "latest": null
+  },
+  "bitnami/minio": {
+   "exists": true,
+   "pull_count": 58106365,
+   "registered": "2019-04-26T13:45:37.652279Z",
+   "last_updated": "2025-09-19T09:54:16.296696Z",
+   "tags": 0,
+   "latest": null
+  },
+  "bitnami/postgresql": {
+   "exists": true,
+   "pull_count": 3768605092,
+   "registered": "2016-01-19T17:43:15.151391Z",
+   "last_updated": "2026-12-12T08:35:07.135427Z",
+   "tags": 1214,
+   "latest": {
+    "digest": "sha256:ba3a722cc92ac9117df59b3253734667e805fab90b01f4df50368f7964d44567",
+    "pushed": "2026-12-12T08:32:46.35946Z",
+    "same_digest": []
+   }
+  },
+  "bitnami/redis": {
+   "exists": true,
+   "pull_count": 3347874257,
+   "registered": "2015-06-16T00:39:13.718406Z",
+   "last_updated": "2026-12-08T10:44:40.85482Z",
+   "tags": 642,
+   "latest": {
+    "digest": "sha256:94663aefa4f26531c1f63dfe3d0ea175c45a6b70cd3d30323324a86d928532b0",
+    "pushed": "2026-12-08T10:43:35.014579Z",
+    "same_digest": []
+   }
+  },
+  "rustfs/rustfs": {
+   "exists": true,
+   "pull_count": 34821166,
+   "registered": "2024-10-22T01:56:31.199283Z",
+   "last_updated": "2026-12-17T19:22:16.892894Z",
+   "tags": 222,
+   "latest": {
+    "digest": "sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c",
+    "pushed": "2026-11-26T11:59:44.530864Z",
+    "same_digest": [
+     "1.0.7"
+    ]
+   }
+  },
+  "syncthing/syncthing": {
+   "exists": true,
+   "pull_count": 157153042,
+   "registered": "2018-03-24T08:15:58.321796Z",
+   "last_updated": "2026-12-14T03:58:36.905886Z",
+   "tags": 231,
+   "latest": {
+    "digest": "sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078",
+    "pushed": "2026-12-08T10:10:29.022756Z",
+    "same_digest": [
+     "2.2",
+     "2.2.0",
+     "2"
+    ]
+   }
+  },
+  "library/nextcloud": {
+   "exists": true,
+   "pull_count": 1054844945,
+   "registered": "2016-12-30T18:54:29.826116Z",
+   "last_updated": "2026-12-17T22:52:26.495861Z",
+   "tags": 2559,
+   "latest": {
+    "digest": "sha256:96cdc543cdb9f211d6fbd68fc0fdc81e002fe796f053f20b4b36d8d89591be60",
+    "pushed": "2026-12-17T22:52:10.141166Z",
+    "same_digest": [
+     "stable-apache",
+     "stable",
+     "production-apache",
+     "production",
+     "apache",
+     "35.0.4-apache",
+     "35.0.4",
+     "35.0-apache",
+     "35.0",
+     "35-apache",
+     "35"
+    ]
+   }
+  },
+  "collabora/code": {
+   "exists": true,
+   "pull_count": 128278703,
+   "registered": "2016-07-19T09:36:52.378228Z",
+   "last_updated": "2026-11-20T16:07:57.776791Z",
+   "tags": 590,
+   "latest": {
+    "digest": "sha256:a2f5d4e88addd46033d8440f7a13b82f7e6fe444bf8c6b5a3eadc789f0b5342b",
+    "pushed": "2026-11-20T16:07:51.006078Z",
+    "same_digest": [
+     "26.04.6.2.1"
+    ]
+   }
+  },
+  "ollama/ollama": {
+   "exists": true,
+   "pull_count": 214859996,
+   "registered": "2023-06-29T23:27:34.326426Z",
+   "last_updated": "2026-12-17T21:41:27.035928Z",
+   "tags": 1368,
+   "latest": {
+    "digest": "sha256:fd07cd63f1f4bd2243d7d85d1b1b0ab89404ce29f21ad87128bf5e75426c93d8",
+    "pushed": "2026-12-17T01:05:33.364764Z",
+    "same_digest": [
+     "0.40.23"
+    ]
+   }
+  },
+  "vllm/vllm-openai": {
+   "exists": true,
+   "pull_count": 49811786,
+   "registered": "2023-11-19T08:58:49.384988Z",
+   "last_updated": "2026-12-17T07:17:14.937787Z",
+   "tags": 828,
+   "latest": {
+    "digest": "sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56",
+    "pushed": "2026-12-09T09:36:03.126841Z",
+    "same_digest": [
+     "v0.35.0"
+    ]
+   }
+  },
+  "localai/localai": {
+   "exists": true,
+   "pull_count": 12107283,
+   "registered": "2024-01-03T16:59:43.533287Z",
+   "last_updated": "2026-12-17T19:49:11.694964Z",
+   "tags": 64652,
+   "latest": {
+    "digest": "sha256:a1d7e168f81f4da1ebaf065933c862b0a4377a16cfa5c3e8642c46cafea28a2c",
+    "pushed": "2026-12-05T09:49:06.000179Z",
+    "same_digest": []
+   }
+  },
+  "mintplexlabs/anythingllm": {
+   "exists": true,
+   "pull_count": 5632673,
+   "registered": "2023-11-18T03:04:10.623547Z",
+   "last_updated": "2026-12-17T16:43:55.473149Z",
+   "tags": 125,
+   "latest": {
+    "digest": "sha256:938804aa3a27636ba14b0913ddb0d70385884e9194ff6394216442e9ad8de63b",
+    "pushed": "2026-12-17T16:43:54.995907Z",
+    "same_digest": [
+     "master"
+    ]
+   }
+  },
+  "langgenius/dify-api": {
+   "exists": true,
+   "pull_count": 27347552,
+   "registered": "2023-05-08T04:23:45.808048Z",
+   "last_updated": "2026-12-17T19:16:47.499834Z",
+   "tags": 27249,
+   "latest": {
+    "digest": "sha256:9b695216a19781423c88a1498d9e8350139d510e7ec47e74ffc234d242c6300a",
+    "pushed": "2026-12-11T07:49:38.440292Z",
+    "same_digest": []
+   }
+  },
+  "flowiseai/flowise": {
+   "exists": true,
+   "pull_count": 7734488,
+   "registered": "2023-04-10T21:39:38.509546Z",
+   "last_updated": "2026-07-31T13:26:59.269Z",
+   "tags": 92,
+   "latest": {
+    "digest": "sha256:cf880b17b1290fbaebebc76c33954bde67b3775aff95feec72a1d060cc81e43d",
+    "pushed": "2026-07-29T16:28:19.363407Z",
+    "same_digest": []
+   }
+  },
+  "n8nio/n8n": {
+   "exists": true,
+   "pull_count": 301742905,
+   "registered": "2019-06-22T18:34:47.754637Z",
+   "last_updated": "2026-12-17T08:55:06.016024Z",
+   "tags": 8783,
+   "latest": {
+    "digest": "sha256:fa684c10c77035ade488097fb854fbe172685c4274471f10226b28ee46a6c2ec",
+    "pushed": "2026-12-17T08:55:05.716233Z",
+    "same_digest": [
+     "stable",
+     "3.6.6-6bea05e",
+     "3.6.6"
+    ]
+   }
+  },
+  "langfuse/langfuse": {
+   "exists": true,
+   "pull_count": 24608267,
+   "registered": "2024-04-12T18:33:29.66084Z",
+   "last_updated": "2026-12-17T22:45:45.495811Z",
+   "tags": 3957,
+   "latest": {
+    "digest": "sha256:4992628a2ba61e49224819c66a7de2aac7a0c7255ee51e1023ee492480ca0a47",
+    "pushed": "2026-12-17T22:45:44.624073Z",
+    "same_digest": [
+     "4.101",
+     "4",
+     "sha-4abee97",
+     "4.101.0"
+    ]
+   }
+  },
+  "gitea/gitea": {
+   "exists": true,
+   "pull_count": 400973137,
+   "registered": "2016-11-29T07:04:30.946692Z",
+   "last_updated": "2026-12-17T21:21:54.110966Z",
+   "tags": 917,
+   "latest": {
+    "digest": "sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309",
+    "pushed": "2026-11-15T20:11:33.405102Z",
+    "same_digest": [
+     "28.4",
+     "28",
+     "28.4.0"
+    ]
+   }
+  },
+  "gitlab/gitlab-ce": {
+   "exists": true,
+   "pull_count": 394489260,
+   "registered": "2015-07-10T20:30:35.986262Z",
+   "last_updated": "2026-12-17T13:45:55.830242Z",
+   "tags": 1466,
+   "latest": {
+    "digest": "sha256:ee679d1bf127f7494bf39b8028193b4fab2dc71705856c19fc6f78ef94fc3716",
+    "pushed": "2026-12-17T13:45:55.530333Z",
+    "same_digest": [
+     "rc",
+     "19.7.0-ce.0"
+    ]
+   }
+  },
+  "woodpeckerci/woodpecker-server": {
+   "exists": true,
+   "pull_count": 4036775,
+   "registered": "2021-05-25T12:35:57.828086Z",
+   "last_updated": "2026-12-15T13:19:52.106565Z",
+   "tags": 5582,
+   "latest": {
+    "digest": "sha256:ed8cdc14dad4488d595786373ffbf5c7eea2de9ae183e97fd40308e486cb94a9",
+    "pushed": "2026-03-25T10:59:10.594107Z",
+    "same_digest": []
+   }
+  },
+  "jenkins/jenkins": {
+   "exists": true,
+   "pull_count": 5017453312,
+   "registered": "2017-06-23T07:30:49.425728Z",
+   "last_updated": "2026-12-15T07:58:29.705581Z",
+   "tags": 7587,
+   "latest": {
+    "digest": "sha256:df460d09a5c7d2f4a5756900992c88a437e3e39dfbc727a9a2d6f445a6c71260",
+    "pushed": "2026-12-15T07:55:26.281892Z",
+    "same_digest": [
+     "2.595-1",
+     "2.595",
+     "latest-jdk21",
+     "jdk21",
+     "2.595-1-jdk21",
+     "2.595-jdk21"
+    ]
+   }
+  },
+  "goharbor/harbor-core": {
+   "exists": true,
+   "pull_count": 31628046,
+   "registered": "2018-09-19T11:49:03.830527Z",
+   "last_updated": "2026-12-17T09:31:06.297664Z",
+   "tags": 448,
+   "latest": null
+  },
+  "renovate/renovate": {
+   "exists": true,
+   "pull_count": 1484845381,
+   "registered": "2018-03-08T14:25:51.856543Z",
+   "last_updated": "2026-12-17T22:56:42.899473Z",
+   "tags": 47578,
+   "latest": {
+    "digest": "sha256:1f09351dcecd984cb865e8c83565357e6ee0121e46e03f1ab9d1654a1870b21c",
+    "pushed": "2026-12-17T22:54:47.012441Z",
+    "same_digest": [
+     "45.40",
+     "45",
+     "45.40.4"
+    ]
+   }
+  },
+  "library/docker": {
+   "exists": true,
+   "pull_count": 3721587275,
+   "registered": "2015-08-21T19:51:50.302672Z",
+   "last_updated": "2026-12-16T16:07:42.20652Z",
+   "tags": 3200,
+   "latest": {
+    "digest": "sha256:13e787938caa6db4659ffe840640dddf1c406e2cff139d315df75c3407345ca5",
+    "pushed": "2026-12-16T10:08:13.533481Z",
+    "same_digest": [
+     "dind",
+     "29.10.2-dind-alpine3.25",
+     "29.10.2-dind",
+     "29.10.2-alpine3.25",
+     "29.10.2",
+     "29.10-dind",
+     "29.10",
+     "29-dind",
+     "29"
+    ]
+   }
+  },
+  "library/registry": {
+   "exists": true,
+   "pull_count": 1810612814,
+   "registered": "2014-01-03T18:46:40Z",
+   "last_updated": "2026-12-17T20:38:26.220683Z",
+   "tags": 73,
+   "latest": {
+    "digest": "sha256:5899cc96578f6bebce9d7cf8a910ced5f15b42ca5914544d2552ba8e89cfb92a",
+    "pushed": "2026-12-17T20:38:23.711611Z",
+    "same_digest": [
+     "3.1.4",
+     "3.1",
+     "3"
+    ]
+   }
+  },
+  "containrrr/watchtower": {
+   "exists": true,
+   "pull_count": 8258291166,
+   "registered": "2019-04-03T11:09:04.935273Z",
+   "last_updated": "2024-01-03T11:29:04.187936Z",
+   "tags": 160,
+   "latest": {
+    "digest": "sha256:6dd50763bbd632a83cb154d5451700530d1e44200b268a4e9488fefdfcf2b038",
+    "pushed": "2023-11-11T18:52:13.086154Z",
+    "same_digest": [
+     "1.7.1"
+    ]
+   }
+  },
+  "portainer/portainer-ce": {
+   "exists": true,
+   "pull_count": 1620152225,
+   "registered": "2020-08-27T05:42:34.203113Z",
+   "last_updated": "2026-12-17T04:53:05.255538Z",
+   "tags": 1733,
+   "latest": {
+    "digest": "sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f",
+    "pushed": "2026-12-17T04:52:58.501075Z",
+    "same_digest": [
+     "lts",
+     "sts",
+     "2.45.6"
+    ]
+   }
+  },
+  "louislam/dockge": {
+   "exists": true,
+   "pull_count": 39520018,
+   "registered": "2023-11-04T09:25:07.094052Z",
+   "last_updated": "2026-12-17T02:08:17.54605Z",
+   "tags": 25,
+   "latest": {
+    "digest": "sha256:335c6368b880ecc203236ed89e6e5232e0d6578e8ef5920e4a502390451502bf",
+    "pushed": "2025-03-30T17:41:15.164425Z",
+    "same_digest": [
+     "beta",
+     "1.5.0",
+     "1"
+    ]
+   }
+  },
+  "dokploy/dokploy": {
+   "exists": true,
+   "pull_count": 17429600,
+   "registered": "2024-04-21T07:40:17.21329Z",
+   "last_updated": "2026-12-16T21:57:40.500447Z",
+   "tags": 210,
+   "latest": {
+    "digest": "sha256:1d4836323ae6db0ee0600d58fb097f974cf4e3915edcfd876733b87b56ff6df7",
+    "pushed": "2026-12-12T00:32:53.269412Z",
+    "same_digest": [
+     "v0.31.12"
+    ]
+   }
+  },
+  "rancher/k3s": {
+   "exists": true,
+   "pull_count": 82400613,
+   "registered": "2019-01-22T21:52:36.525166Z",
+   "last_updated": "2026-12-17T20:01:46.1107Z",
+   "tags": 4003,
+   "latest": {
+    "digest": "sha256:5e0707cfd1239b358ef73f3254bc3eadc027dd30cd5ec6ca41e29e47652a1b8c",
+    "pushed": "2025-09-22T23:38:37.639598Z",
+    "same_digest": []
+   }
+  },
+  "grafana/grafana": {
+   "exists": true,
+   "pull_count": 5429765782,
+   "registered": "2015-02-06T09:29:43.405876Z",
+   "last_updated": "2026-12-17T02:05:48.898438Z",
+   "tags": 2131,
+   "latest": {
+    "digest": "sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2",
+    "pushed": "2026-12-08T10:17:50.365057Z",
+    "same_digest": [
+     "13.4",
+     "13.4.0"
+    ]
+   }
+  },
+  "prom/prometheus": {
+   "exists": true,
+   "pull_count": 2068478728,
+   "registered": "2014-10-21T19:55:09.031208Z",
+   "last_updated": "2026-12-17T23:06:17.846389Z",
+   "tags": 442,
+   "latest": {
+    "digest": "sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+    "pushed": "2026-12-11T09:00:54.423946Z",
+    "same_digest": [
+     "v3",
+     "v3-busybox",
+     "latest-busybox",
+     "v3.17.0",
+     "v3.17.0-busybox"
+    ]
+   }
+  },
+  "grafana/loki": {
+   "exists": true,
+   "pull_count": 4845023181,
+   "registered": "2018-12-05T13:04:02.646419Z",
+   "last_updated": "2026-12-17T23:19:08.62105Z",
+   "tags": 28849,
+   "latest": {
+    "digest": "sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e",
+    "pushed": "2026-11-27T14:59:46.641538Z",
+    "same_digest": []
+   }
+  },
+  "louislam/uptime-kuma": {
+   "exists": true,
+   "pull_count": 219138623,
+   "registered": "2021-07-10T04:16:58.599685Z",
+   "last_updated": "2026-12-17T02:07:42.17288Z",
+   "tags": 455,
+   "latest": {
+    "digest": "sha256:70233f4acb5163fd2a59a49909cf01e44415cecff13dba69e3a86647a2919f83",
+    "pushed": "2026-09-16T11:41:52.717828Z",
+    "same_digest": [
+     "1"
+    ]
+   }
+  },
+  "netdata/netdata": {
+   "exists": true,
+   "pull_count": 535298947,
+   "registered": "2018-09-22T11:02:09.635617Z",
+   "last_updated": "2026-12-17T19:18:19.85443Z",
+   "tags": 324,
+   "latest": {
+    "digest": "sha256:bc3f4775e1a74476b8001c42c48f02e444daf6f186b4cc7fe485eff1247f16c7",
+    "pushed": "2026-12-17T01:33:53.480917Z",
+    "same_digest": [
+     "edge-0",
+     "edge"
+    ]
+   }
+  },
+  "henrygd/beszel": {
+   "exists": true,
+   "pull_count": 33892252,
+   "registered": "2024-07-22T01:03:03.201288Z",
+   "last_updated": "2026-11-13T19:08:21.252331Z",
+   "tags": 102,
+   "latest": {
+    "digest": "sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2",
+    "pushed": "2026-11-12T18:35:37.994703Z",
+    "same_digest": [
+     "edge",
+     "0",
+     "0.21",
+     "0.21.2"
+    ]
+   }
+  },
+  "amir20/dozzle": {
+   "exists": true,
+   "pull_count": 377068320,
+   "registered": "2018-10-30T22:45:41.48601Z",
+   "last_updated": "2026-12-17T19:22:03.414631Z",
+   "tags": 3785,
+   "latest": {
+    "digest": "sha256:c72706ef053551396484a067536a9784a1815e80f061c7e57aecdb366932a712",
+    "pushed": "2026-12-14T18:38:15.198498Z",
+    "same_digest": [
+     "v11",
+     "v11.6",
+     "v11.6.3"
+    ]
+   }
+  },
+  "library/matomo": {
+   "exists": true,
+   "pull_count": 142026493,
+   "registered": "2018-04-25T18:42:57.694802Z",
+   "last_updated": "2026-12-17T23:12:24.790449Z",
+   "tags": 557,
+   "latest": {
+    "digest": "sha256:ac3de1a77fcbb978dbe9c96e6b5f90e57c0f6ca1d4b2428e540fa62c0d438206",
+    "pushed": "2026-12-17T23:12:13.560321Z",
+    "same_digest": [
+     "apache",
+     "6.0-apache",
+     "6.0",
+     "6-apache",
+     "6"
+    ]
+   }
+  },
+  "binwiederhier/ntfy": {
+   "exists": true,
+   "pull_count": 35185005,
+   "registered": "2021-10-24T02:50:22.86684Z",
+   "last_updated": "2026-12-08T15:50:39.855304Z",
+   "tags": 531,
+   "latest": {
+    "digest": "sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559",
+    "pushed": "2026-12-08T15:50:29.79032Z",
+    "same_digest": [
+     "v2.38",
+     "v2",
+     "v2.38.4"
+    ]
+   }
+  },
+  "jellyfin/jellyfin": {
+   "exists": true,
+   "pull_count": 494921447,
+   "registered": "2018-12-08T02:46:04.5261Z",
+   "last_updated": "2026-12-14T22:11:54.26276Z",
+   "tags": 13755,
+   "latest": {
+    "digest": "sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771",
+    "pushed": "2026-10-26T21:26:52.976761Z",
+    "same_digest": [
+     "12",
+     "12.4",
+     "12.4.20261026-211555"
+    ]
+   }
+  },
+  "plexinc/pms-docker": {
+   "exists": true,
+   "pull_count": 934796315,
+   "registered": "2016-12-08T23:34:57.896612Z",
+   "last_updated": "2026-12-16T15:04:58.488202Z",
+   "tags": 244,
+   "latest": {
+    "digest": "sha256:78be67b5a53da4ca21c9c78614486b9e54a39715f2c4eb558b451c7ff49e02ff",
+    "pushed": "2026-12-01T22:57:44.914378Z",
+    "same_digest": [
+     "1.43.6.11212-fa660d0cd"
+    ]
+   }
+  },
+  "linuxserver/radarr": {
+   "exists": true,
+   "pull_count": 2379805193,
+   "registered": "2017-01-10T22:07:45.687869Z",
+   "last_updated": "2026-12-16T18:17:26.501285Z",
+   "tags": 19670,
+   "latest": {
+    "digest": "sha256:07d984c203ea7f124d7382cf8155b3a84737f2d7877447259c9d20b69702d994",
+    "pushed": "2026-12-14T07:03:18.150035Z",
+    "same_digest": [
+     "7.0.3",
+     "version-7.0.3.10918",
+     "7.0.3.10918-ls331"
+    ]
+   }
+  },
+  "linuxserver/sonarr": {
+   "exists": true,
+   "pull_count": 2360853588,
+   "registered": "2015-05-10T20:58:26.110242Z",
+   "last_updated": "2026-12-12T12:34:40.24174Z",
+   "tags": 8614,
+   "latest": {
+    "digest": "sha256:b1741c12b620ed9345bafd5b0266c28ac8c44b46a3ee8548ab0f15c501d54156",
+    "pushed": "2026-12-12T12:33:11.678072Z",
+    "same_digest": [
+     "4.0.20",
+     "version-4.0.20.3014",
+     "4.0.20.3014-ls9"
+    ]
+   }
+  },
+  "linuxserver/prowlarr": {
+   "exists": true,
+   "pull_count": 48069211,
+   "registered": "2021-06-06T00:57:36.203689Z",
+   "last_updated": "2026-12-17T22:46:43.463908Z",
+   "tags": 15973,
+   "latest": {
+    "digest": "sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0",
+    "pushed": "2026-12-16T15:02:38.584626Z",
+    "same_digest": [
+     "3.1.0",
+     "version-3.1.0.5799",
+     "3.1.0.5799-ls173"
+    ]
+   }
+  },
+  "deluan/navidrome": {
+   "exists": true,
+   "pull_count": 69465538,
+   "registered": "2020-01-24T01:06:27.961313Z",
+   "last_updated": "2026-12-17T22:49:47.686061Z",
+   "tags": 3476,
+   "latest": {
+    "digest": "sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4",
+    "pushed": "2026-11-29T21:24:18.747956Z",
+    "same_digest": [
+     "0.65.0"
+    ]
+   }
+  },
+  "advplyr/audiobookshelf": {
+   "exists": true,
+   "pull_count": 6945695,
+   "registered": "2021-08-12T12:16:36.443399Z",
+   "last_updated": "2026-12-15T23:39:03.646334Z",
+   "tags": 198,
+   "latest": {
+    "digest": "sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed",
+    "pushed": "2026-12-13T00:02:22.011632Z",
+    "same_digest": [
+     "2.39.0"
+    ]
+   }
+  },
+  "homeassistant/home-assistant": {
+   "exists": true,
+   "pull_count": 814722847,
+   "registered": "2016-04-15T06:29:32.001828Z",
+   "last_updated": "2026-12-17T02:27:49.889182Z",
+   "tags": 5726,
+   "latest": {
+    "digest": "sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d",
+    "pushed": "2026-12-10T20:52:15.495242Z",
+    "same_digest": [
+     "stable",
+     "rc",
+     "beta",
+     "2026.12",
+     "2026.12.2"
+    ]
+   }
+  },
+  "library/wordpress": {
+   "exists": true,
+   "pull_count": 1524186849,
+   "registered": "2014-06-05T19:59:25Z",
+   "last_updated": "2026-12-17T21:19:11.298159Z",
+   "tags": 6216,
+   "latest": {
+    "digest": "sha256:572ef519ee464a6c39a3dbbfb2920c82b43298993bd58e085065bc475c47cb39",
+    "pushed": "2026-12-17T21:17:57.350688Z",
+    "same_digest": [
+     "php8.3-apache",
+     "php8.3",
+     "apache",
+     "7.2.0-php8.3-apache",
+     "7.2.0-php8.3",
+     "7.2.0-apache",
+     "7.2.0",
+     "7.2-php8.3-apache",
+     "7.2-php8.3",
+     "7.2-apache",
+     "7.2"
+    ]
+   }
+  },
+  "library/ghost": {
+   "exists": true,
+   "pull_count": 384511719,
+   "registered": "2015-02-23T20:54:08.964251Z",
+   "last_updated": "2026-12-17T20:46:02.833432Z",
+   "tags": 2745,
+   "latest": {
+    "digest": "sha256:ac99211418033020109dc71899c52147ff530e802ccdf9a6a5590b827cde797c",
+    "pushed": "2026-12-16T20:46:35.310469Z",
+    "same_digest": [
+     "bookworm",
+     "6.84.1-bookworm",
+     "6.84.1",
+     "6.84-bookworm",
+     "6.84",
+     "6-bookworm",
+     "6"
+    ]
+   }
+  },
+  "linuxserver/bookstack": {
+   "exists": true,
+   "pull_count": 75548128,
+   "registered": "2018-08-20T04:45:22.856298Z",
+   "last_updated": "2026-12-16T20:08:55.874086Z",
+   "tags": 3029,
+   "latest": {
+    "digest": "sha256:7d4ed5088c55a7c4c32cbd50619928bdbc8f928a7e266f8b5b2388cd38f4662c",
+    "pushed": "2026-12-16T20:08:41.708363Z",
+    "same_digest": [
+     "26.12.1",
+     "version-v26.12.1",
+     "v26.12.1-ls306"
+    ]
+   }
+  },
+  "outlinewiki/outline": {
+   "exists": true,
+   "pull_count": 18446039,
+   "registered": "2019-08-21T15:42:07.205371Z",
+   "last_updated": "2026-12-17T03:07:15.675541Z",
+   "tags": 241,
+   "latest": {
+    "digest": "sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4",
+    "pushed": "2026-11-15T15:57:14.007367Z",
+    "same_digest": [
+     "1.13.0",
+     "1.13"
+    ]
+   }
+  },
+  "freshrss/freshrss": {
+   "exists": true,
+   "pull_count": 43348081,
+   "registered": "2018-03-04T00:17:56.452086Z",
+   "last_updated": "2026-12-17T22:24:44.206491Z",
+   "tags": 130,
+   "latest": {
+    "digest": "sha256:31b0acfcb8e11600aa6ce697ff8d9d7ea620c85d766e5e764f487b433d20d066",
+    "pushed": "2026-11-23T08:32:47.853279Z",
+    "same_digest": [
+     "1",
+     "1.31.0"
+    ]
+   }
+  },
+  "matrixdotorg/synapse": {
+   "exists": true,
+   "pull_count": 71081096,
+   "registered": "2018-05-11T16:55:14.07413Z",
+   "last_updated": "2026-12-17T11:02:33.809936Z",
+   "tags": 3677,
+   "latest": {
+    "digest": "sha256:51cd87504ab4e6816d5587f2c75f5a3f7da3af348fa74feaf5003c01906e0d2e",
+    "pushed": "2026-12-17T10:25:49.370872Z",
+    "same_digest": [
+     "sha-9a0ba17"
+    ]
+   }
+  },
+  "listmonk/listmonk": {
+   "exists": true,
+   "pull_count": 8835599,
+   "registered": "2019-07-12T05:49:37.754484Z",
+   "last_updated": "2026-12-17T02:15:22.849125Z",
+   "tags": 136,
+   "latest": {
+    "digest": "sha256:f535d59e14991337a9f2d570273685378ae86b0d7698c3e00da444e3bc205286",
+    "pushed": "2026-06-26T10:24:02.521114Z",
+    "same_digest": [
+     "v6.2.0"
+    ]
+   }
+  },
+  "library/odoo": {
+   "exists": true,
+   "pull_count": 59446962,
+   "registered": "2015-01-06T22:01:34.747953Z",
+   "last_updated": "2026-12-16T09:12:40.179585Z",
+   "tags": 240,
+   "latest": {
+    "digest": "sha256:6db78f0b6876775dca62bd693b847e589b0c6b9c49ff5dea3a805c0f614d0655",
+    "pushed": "2026-12-16T09:12:39.33577Z",
+    "same_digest": [
+     "20.0-20261215",
+     "20.0",
+     "20"
+    ]
+   }
+  },
+  "stalwartlabs/stalwart": {
+   "exists": true,
+   "pull_count": 4796007,
+   "registered": "2025-05-20T08:28:55.870579Z",
+   "last_updated": "2026-12-16T19:31:55.992419Z",
+   "tags": 206,
+   "latest": {
+    "digest": "sha256:da0483a0799aee8ceba5233e85c89ca7aff26ad07c4b14aeab4c56a2e37d402a",
+    "pushed": "2026-12-16T19:30:56.405439Z",
+    "same_digest": [
+     "v1.3.1",
+     "v1",
+     "v1.3"
+    ]
+   }
+  },
+  "library/python": {
+   "exists": true,
+   "pull_count": 9946057222,
+   "registered": "2014-06-24T09:53:24Z",
+   "last_updated": "2026-12-17T23:09:24.682352Z",
+   "tags": 4175,
+   "latest": {
+    "digest": "sha256:d7b6a37ac99f6b70421289ab39653d5afa3442dbf8da38fe9da1faed005561d8",
+    "pushed": "2026-12-11T11:09:07.217437Z",
+    "same_digest": [
+     "3",
+     "3.15.3",
+     "3.15"
+    ]
+   }
+  },
+  "library/node": {
+   "exists": true,
+   "pull_count": 7761446980,
+   "registered": "2014-06-05T19:19:53Z",
+   "last_updated": "2026-12-17T20:42:59.759006Z",
+   "tags": 9448,
+   "latest": {
+    "digest": "sha256:70abf790b2a5d932cc4533b4cfedf86934c15d174271d089eb6aadfda9abaa92",
+    "pushed": "2026-12-17T20:42:09.92289Z",
+    "same_digest": [
+     "trixie",
+     "lts-trixie",
+     "lts-lithium",
+     "lts",
+     "lithium-trixie",
+     "lithium",
+     "current-trixie",
+     "current",
+     "26.15-trixie",
+     "26.15",
+     "26-trixie",
+     "26"
+    ]
+   }
+  },
+  "library/php": {
+   "exists": true,
+   "pull_count": 1436879446,
+   "registered": "2014-09-04T19:15:45.540234Z",
+   "last_updated": "2026-12-17T21:57:48.033325Z",
+   "tags": 16644,
+   "latest": {
+    "digest": "sha256:060926276f19a3b1044404d9494dc55203f73609e9a76e871f0866cb10d399ed",
+    "pushed": "2026-12-17T16:08:27.790285Z",
+    "same_digest": []
+   }
+  },
+  "library/httpd": {
+   "exists": true,
+   "pull_count": 4770666791,
+   "registered": "2014-11-03T20:13:35.098911Z",
+   "last_updated": "2026-12-16T16:52:43.758987Z",
+   "tags": 219,
+   "latest": {
+    "digest": "sha256:9cf7522cf82993ba13c53f0a81ff3b4fff5ae2a7e50daaa95421fbf13f8ec82f",
+    "pushed": "2026-12-12T10:52:56.093121Z",
+    "same_digest": [
+     "trixie",
+     "2.4.72-trixie",
+     "2.4.72",
+     "2.4-trixie",
+     "2.4",
+     "2-trixie",
+     "2"
+    ]
+   }
+  },
+  "library/varnish": {
+   "exists": true,
+   "pull_count": 23372425,
+   "registered": "2019-07-04T23:06:49.26155Z",
+   "last_updated": "2026-12-15T23:19:22.670607Z",
+   "tags": 155,
+   "latest": {
+    "digest": "sha256:cc731e4a88c4b6771c2d88983965ed766c24bc4fa2e78d3160b70dd76b9e628f",
+    "pushed": "2026-12-14T23:19:24.426198Z",
+    "same_digest": [
+     "stable",
+     "fresh",
+     "9.1.1-1",
+     "9.1.1",
+     "9.1",
+     "9"
+    ]
+   }
+  },
+  "library/kong": {
+   "exists": true,
+   "pull_count": 367071052,
+   "registered": "2016-08-31T21:12:34.623235Z",
+   "last_updated": "2026-12-16T07:51:45.943519Z",
+   "tags": 479,
+   "latest": {
+    "digest": "sha256:f39e2df1b00f104c8c430f423e6753b669a901da7bb420803524dafdf6594683",
+    "pushed": "2026-12-16T07:51:42.489895Z",
+    "same_digest": [
+     "ubuntu",
+     "3.9.5-ubuntu",
+     "3.9.5",
+     "3.9-ubuntu",
+     "3.9",
+     "3"
+    ]
+   }
+  },
+  "library/memcached": {
+   "exists": true,
+   "pull_count": 13474786996,
+   "registered": "2015-01-01T01:13:49.166092Z",
+   "last_updated": "2026-12-16T17:34:46.986436Z",
+   "tags": 317,
+   "latest": {
+    "digest": "sha256:bea64a1872e8837d55614f1d00d70b03b94e9a262315228d54bcaa33978ed91b",
+    "pushed": "2026-12-15T17:34:59.119286Z",
+    "same_digest": [
+     "trixie",
+     "1.6.47-trixie",
+     "1.6.47",
+     "1.6-trixie",
+     "1.6",
+     "1-trixie",
+     "1"
+    ]
+   }
+  },
+  "library/couchdb": {
+   "exists": true,
+   "pull_count": 210976251,
+   "registered": "2016-02-25T01:08:56.325238Z",
+   "last_updated": "2026-12-16T03:33:31.969593Z",
+   "tags": 65,
+   "latest": {
+    "digest": "sha256:7a230ebf27b5889f263108ea3d3bb37ae3337302c4a40520ded6571690425214",
+    "pushed": "2026-12-16T03:33:31.3657Z",
+    "same_digest": [
+     "3.5.4",
+     "3.5",
+     "3"
+    ]
+   }
+  },
+  "library/neo4j": {
+   "exists": true,
+   "pull_count": 338497927,
+   "registered": "2015-10-20T21:03:16.367052Z",
+   "last_updated": "2026-12-14T22:44:32.54184Z",
+   "tags": 1981,
+   "latest": {
+    "digest": "sha256:c105b85158dc45022ad53f976d59feb00502d128292f1b75fe61aaa13b4847a2",
+    "pushed": "2026-12-10T22:44:40.95407Z",
+    "same_digest": [
+     "trixie",
+     "community-trixie",
+     "community",
+     "2026.11.0-trixie",
+     "2026.11.0-community-trixie",
+     "2026.11.0-community",
+     "2026.11.0",
+     "2026.11-trixie",
+     "2026.11-community-trixie",
+     "2026.11-community",
+     "2026.11",
+     "2026-trixie",
+     "2026-community-trixie",
+     "2026-community",
+     "2026"
+    ]
+   }
+  },
+  "library/cassandra": {
+   "exists": true,
+   "pull_count": 280069266,
+   "registered": "2015-05-01T20:03:40.503921Z",
+   "last_updated": "2026-12-02T08:40:44.629374Z",
+   "tags": 256,
+   "latest": {
+    "digest": "sha256:2f273c245a9252da83fae68a926036c4ed7988c69a847c7b6e73e8f802eada31",
+    "pushed": "2026-12-02T08:40:39.599669Z",
+    "same_digest": [
+     "trixie",
+     "5.0.9-trixie",
+     "5.0.9",
+     "5.0-trixie",
+     "5.0",
+     "5-trixie",
+     "5"
+    ]
+   }
+  },
+  "library/percona": {
+   "exists": true,
+   "pull_count": 244776131,
+   "registered": "2015-02-23T23:00:36.787103Z",
+   "last_updated": "2026-12-11T04:11:07.839303Z",
+   "tags": 381,
+   "latest": {
+    "digest": "sha256:8e77cd4bdbed624550ca5bc504b873ac06eb6de88f1b20f7b78b15114aecac67",
+    "pushed": "2021-09-15T19:25:05.957288Z",
+    "same_digest": []
+   }
+  },
+  "library/nats": {
+   "exists": true,
+   "pull_count": 276380023,
+   "registered": "2015-08-11T23:44:41.247743Z",
+   "last_updated": "2026-12-16T10:57:52.931435Z",
+   "tags": 1580,
+   "latest": {
+    "digest": "sha256:a12897667ebef56d372cf2d3cc18bdea3491c1af362e641e28668f71e83fe23d",
+    "pushed": "2026-12-16T10:57:45.513637Z",
+    "same_digest": [
+     "2.15.4",
+     "2.15",
+     "2"
+    ]
+   }
+  },
+  "library/solr": {
+   "exists": true,
+   "pull_count": 360234330,
+   "registered": "2015-10-16T23:15:45.859085Z",
+   "last_updated": "2026-12-16T12:59:05.820638Z",
+   "tags": 310,
+   "latest": {
+    "digest": "sha256:d6387388555d35b71c08bdae155fa90f833807bdc034082540fbc730fc339967",
+    "pushed": "2026-12-16T09:59:32.511028Z",
+    "same_digest": [
+     "10.1.0",
+     "10.1",
+     "10"
+    ]
+   }
+  },
+  "library/zookeeper": {
+   "exists": true,
+   "pull_count": 363719421,
+   "registered": "2016-09-12T21:02:05.855821Z",
+   "last_updated": "2026-12-16T13:59:46.780164Z",
+   "tags": 91,
+   "latest": {
+    "digest": "sha256:e77e33de6270b455200e45c331aa247df422b1c4b9b7ee82767899daaf49be69",
+    "pushed": "2026-12-16T13:59:45.373364Z",
+    "same_digest": [
+     "3.10.0-jre-17",
+     "3.10.0",
+     "3.10-jre-17",
+     "3.10"
+    ]
+   }
+  },
+  "getmeili/meilisearch": {
+   "exists": true,
+   "pull_count": 74669755,
+   "registered": "2019-11-22T10:52:41.990839Z",
+   "last_updated": "2026-12-17T23:21:10.873348Z",
+   "tags": 1115,
+   "latest": {
+    "digest": "sha256:b157ba34b1b66bd0a9bfe88a67b50bcd75048a33eea23d5b3a421b42de9fcc64",
+    "pushed": "2026-12-17T14:22:07.826624Z",
+    "same_digest": [
+     "v1.60.2",
+     "v1",
+     "v1.60"
+    ]
+   }
+  },
+  "typesense/typesense": {
+   "exists": true,
+   "pull_count": 36221560,
+   "registered": "2017-07-14T14:04:18.405447Z",
+   "last_updated": "2026-12-16T19:15:16.229644Z",
+   "tags": 1369,
+   "latest": null
+  },
+  "semitechnologies/weaviate": {
+   "exists": true,
+   "pull_count": 36110921,
+   "registered": "2019-05-07T11:14:04.119628Z",
+   "last_updated": "2026-12-17T17:12:20.191524Z",
+   "tags": 102456,
+   "latest": {
+    "digest": "sha256:e300d41faf1cff599b567b3120c658a5bb7edc7eef8334951316cafb2ae814c2",
+    "pushed": "2026-12-10T10:30:45.93261Z",
+    "same_digest": []
+   }
+  },
+  "chromadb/chroma": {
+   "exists": true,
+   "pull_count": 9882152,
+   "registered": "2023-05-09T03:19:18.715253Z",
+   "last_updated": "2026-10-22T01:10:59.242378Z",
+   "tags": 5082,
+   "latest": {
+    "digest": "sha256:1e0b73a187a28757c572acba508c46f48c9e8b0acaf5c20e6d95cdedce1acdf6",
+    "pushed": "2026-05-05T05:36:39.533991Z",
+    "same_digest": []
+   }
+  },
+  "milvusdb/milvus": {
+   "exists": true,
+   "pull_count": 81376059,
+   "registered": "2019-06-16T11:21:29.872109Z",
+   "last_updated": "2026-12-17T19:08:18.328116Z",
+   "tags": 23737,
+   "latest": {
+    "digest": "sha256:39abb1ad0b8672e97c2ed9befad7cae08bbc02e78c5e78bbd20f2d192dbad470",
+    "pushed": "2026-12-16T10:54:12.084717Z",
+    "same_digest": [
+     "v3.0.8"
+    ]
+   }
+  },
+  "library/adminer": {
+   "exists": true,
+   "pull_count": 415468167,
+   "registered": "2017-01-27T21:45:14.651335Z",
+   "last_updated": "2026-12-17T20:49:11.968016Z",
+   "tags": 156,
+   "latest": {
+    "digest": "sha256:73bc65fbb4867417a71ff7e731aa4d40c390e63aa16b1c978542c0304d2ec92d",
+    "pushed": "2026-12-17T20:49:05.937026Z",
+    "same_digest": [
+     "standalone",
+     "6-standalone",
+     "6"
+    ]
+   }
+  },
+  "library/phpmyadmin": {
+   "exists": true,
+   "pull_count": 104545409,
+   "registered": "2020-08-27T00:39:57.666261Z",
+   "last_updated": "2026-12-17T19:41:58.920903Z",
+   "tags": 56,
+   "latest": {
+    "digest": "sha256:d83e1d3f616cee67a335bcf51010e3c2f62ada3d0afc9a9f6b765873c75e126a",
+    "pushed": "2026-12-17T19:41:45.817093Z",
+    "same_digest": [
+     "apache",
+     "5.2.3-apache",
+     "5.2.3",
+     "5.2-apache",
+     "5.2",
+     "5-apache",
+     "5"
+    ]
+   }
+  },
+  "dpage/pgadmin4": {
+   "exists": true,
+   "pull_count": 461302012,
+   "registered": "2017-10-12T15:43:14.408271Z",
+   "last_updated": "2026-12-10T12:09:58.359372Z",
+   "tags": 318,
+   "latest": {
+    "digest": "sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077",
+    "pushed": "2026-12-10T12:09:57.696968Z",
+    "same_digest": [
+     "9.20.0",
+     "9.20",
+     "9",
+     "2026-12-08"
+    ]
+   }
+  },
+  "library/mongo-express": {
+   "exists": true,
+   "pull_count": 279412784,
+   "registered": "2016-04-06T17:44:46.039Z",
+   "last_updated": "2024-11-21T01:29:49.929897Z",
+   "tags": 67,
+   "latest": {
+    "digest": "sha256:1b23d7976f0210dbec74045c209e52fbb26d29b2e873d6c6fa3d3f0ae32c2a64",
+    "pushed": "2024-05-22T03:29:39.585463Z",
+    "same_digest": [
+     "1.0.2-18-alpine3.18",
+     "1.0.2-18",
+     "1.0.2",
+     "1.0-18-alpine3.18",
+     "1.0-18",
+     "1.0",
+     "1-18-alpine3.18",
+     "1-18",
+     "1"
+    ]
+   }
+  },
+  "chrislusf/seaweedfs": {
+   "exists": true,
+   "pull_count": 56827009,
+   "registered": "2016-09-23T00:56:54.330941Z",
+   "last_updated": "2026-12-17T08:04:26.181036Z",
+   "tags": 4808,
+   "latest": {
+    "digest": "sha256:f26673b1a6c7545d8b68f70513ebe07b71d2c5d1173357039e5b679bcb5ea168",
+    "pushed": "2026-12-15T07:31:37.24824Z",
+    "same_digest": [
+     "4.58"
+    ]
+   }
+  },
+  "seafileltd/seafile-mc": {
+   "exists": true,
+   "pull_count": 21054558,
+   "registered": "2019-06-04T08:21:02.464609Z",
+   "last_updated": "2026-12-10T03:58:10.425875Z",
+   "tags": 160,
+   "latest": {
+    "digest": "sha256:f1e19cc1cdd52ed8ec883de114acaa1e932941515dd6571fce0c0ff02248c4cf",
+    "pushed": "2025-03-19T08:31:19.487979Z",
+    "same_digest": []
+   }
+  },
+  "filebrowser/filebrowser": {
+   "exists": true,
+   "pull_count": 207765464,
+   "registered": "2018-06-06T21:04:02.125902Z",
+   "last_updated": "2026-07-27T20:03:12.789449Z",
+   "tags": 1117,
+   "latest": {
+    "digest": "sha256:a469ea076d4a1b4b1d86a41d130f2f536cd9da996a2b1fb39c0d7635f9d89b9a",
+    "pushed": "2026-07-27T20:02:57.834548Z",
+    "same_digest": [
+     "v2",
+     "v2.63.23"
+    ]
+   }
+  },
+  "photoprism/photoprism": {
+   "exists": true,
+   "pull_count": 85971909,
+   "registered": "2018-09-05T11:36:13.526444Z",
+   "last_updated": "2026-12-17T16:36:39.261516Z",
+   "tags": 414,
+   "latest": {
+    "digest": "sha256:9409cf8e5a6ebcbe3170d14537556cbc20997aaa307096d6eeedbfc5eeef6719",
+    "pushed": "2026-10-29T21:44:18.855794Z",
+    "same_digest": [
+     "ubuntu",
+     "261029"
+    ]
+   }
+  },
+  "paperlessngx/paperless-ngx": {
+   "exists": true,
+   "pull_count": 43117431,
+   "registered": "2022-03-15T15:37:32.030357Z",
+   "last_updated": "2026-12-17T16:48:33.126931Z",
+   "tags": 215,
+   "latest": {
+    "digest": "sha256:c73251886e7a45378371a3995a8dd29868e2e0473b02caf8c1da40f24df52628",
+    "pushed": "2026-12-17T06:47:55.614374Z",
+    "same_digest": [
+     "3.6",
+     "3.6.2"
+    ]
+   }
+  },
+  "linuxserver/lidarr": {
+   "exists": true,
+   "pull_count": 571409306,
+   "registered": "2018-01-09T11:20:11.177322Z",
+   "last_updated": "2026-12-16T12:35:41.897766Z",
+   "tags": 11320,
+   "latest": {
+    "digest": "sha256:840da67c4cb3994238e3d05002851a0ff8f311eb0a37e622720b1e909ee987c9",
+    "pushed": "2026-12-16T12:35:07.85362Z",
+    "same_digest": [
+     "3.1.6",
+     "version-3.1.6.5079",
+     "3.1.6.5079-ls53"
+    ]
+   }
+  },
+  "linuxserver/bazarr": {
+   "exists": true,
+   "pull_count": 480270527,
+   "registered": "2018-09-23T22:55:00.753036Z",
+   "last_updated": "2026-12-17T10:04:30.768349Z",
+   "tags": 13257,
+   "latest": {
+    "digest": "sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb",
+    "pushed": "2026-12-13T18:03:21.035127Z",
+    "same_digest": [
+     "1.6.3",
+     "version-v1.6.3",
+     "v1.6.3-ls377"
+    ]
+   }
+  },
+  "linuxserver/qbittorrent": {
+   "exists": true,
+   "pull_count": 351265111,
+   "registered": "2017-05-19T08:29:37.849398Z",
+   "last_updated": "2026-12-13T22:30:42.256315Z",
+   "tags": 4863,
+   "latest": {
+    "digest": "sha256:28815c59056685ecaa8a5daa56c632912093f834268f29763bb51c48600167fc",
+    "pushed": "2026-12-13T22:29:01.750674Z",
+    "same_digest": [
+     "5.3.1",
+     "version-5.3.1_v2.1.3",
+     "5.3.1_v2.1.3-ls494"
+    ]
+   }
+  },
+  "linuxserver/transmission": {
+   "exists": true,
+   "pull_count": 539370980,
+   "registered": "2015-11-16T21:59:17.80113Z",
+   "last_updated": "2026-12-16T20:56:36.87296Z",
+   "tags": 1654,
+   "latest": {
+    "digest": "sha256:1e4550fd5a2ad828a77b80f7ebdebf1d28d1b442f6047a9dd4c307e4a3666a2a",
+    "pushed": "2026-12-16T20:56:22.99025Z",
+    "same_digest": [
+     "4.1.5",
+     "version-4.1.5-r0",
+     "4.1.5-r0-ls376"
+    ]
+   }
+  },
+  "fallenbagel/jellyseerr": {
+   "exists": true,
+   "pull_count": 43118139,
+   "registered": "2022-03-13T20:28:52.389405Z",
+   "last_updated": "2026-10-13T23:21:50.098157Z",
+   "tags": 142,
+   "latest": {
+    "digest": "sha256:91edd5620e51ed512ecdfd8b2e157c473faf385edf88c3764dc9ec32d310c0df",
+    "pushed": "2026-10-13T23:21:45.684523Z",
+    "same_digest": [
+     "2",
+     "2.7",
+     "2.7.3-deprecated"
+    ]
+   }
+  },
+  "linuxserver/calibre-web": {
+   "exists": true,
+   "pull_count": 204108373,
+   "registered": "2017-07-17T16:51:06.008406Z",
+   "last_updated": "2026-12-15T15:43:41.794565Z",
+   "tags": 6809,
+   "latest": {
+    "digest": "sha256:39dd1ddce2d6f680abeaa5377c734fb0c13b3632778eeca4a37e94806c5d8f3a",
+    "pushed": "2026-12-15T15:43:28.000119Z",
+    "same_digest": [
+     "0.6.28",
+     "version-0.6.28",
+     "0.6.28-ls414"
+    ]
+   }
+  },
+  "gotson/komga": {
+   "exists": true,
+   "pull_count": 48763428,
+   "registered": "2019-08-21T00:00:45.23465Z",
+   "last_updated": "2026-12-08T06:21:14.032719Z",
+   "tags": 496,
+   "latest": {
+    "digest": "sha256:3585021bc37f2a6dd4247c7501c918cf5d760f4e20aaded6cbdc02730369e115",
+    "pushed": "2026-12-08T06:21:08.632309Z",
+    "same_digest": [
+     "1.x",
+     "1.30.3"
+    ]
+   }
+  },
+  "jvmilazz0/kavita": {
+   "exists": true,
+   "pull_count": 14438353,
+   "registered": "2023-09-04T12:21:37.710985Z",
+   "last_updated": "2026-12-17T16:57:20.070281Z",
+   "tags": 454,
+   "latest": {
+    "digest": "sha256:699638256eaf484bb634deb9a68dbf93b9aeb77562bfe2f90c9b57dbdfff2571",
+    "pushed": "2026-12-17T16:57:11.161353Z",
+    "same_digest": [
+     "nightly-0.9.2.0",
+     "nightly",
+     "0.9.2.0"
+    ]
+   }
+  },
+  "nodered/node-red": {
+   "exists": true,
+   "pull_count": 331726506,
+   "registered": "2019-09-30T13:00:37.679021Z",
+   "last_updated": "2026-12-16T18:50:43.865346Z",
+   "tags": 1577,
+   "latest": {
+    "digest": "sha256:8fad872ddf9e2005aa2efb88b3f5f3a438065a6bf4ec50b9e946d52a2c101903",
+    "pushed": "2026-12-16T16:10:26.519681Z",
+    "same_digest": [
+     "latest-24",
+     "5",
+     "5.0",
+     "5.0.11",
+     "5.0.11-24"
+    ]
+   }
+  },
+  "library/eclipse-mosquitto": {
+   "exists": true,
+   "pull_count": 706483257,
+   "registered": "2016-12-13T21:14:20.875719Z",
+   "last_updated": "2026-11-17T19:02:12.575554Z",
+   "tags": 93,
+   "latest": {
+    "digest": "sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+    "pushed": "2026-11-17T19:02:08.054389Z",
+    "same_digest": [
+     "alpine",
+     "2.1.4-alpine",
+     "2.1-alpine",
+     "2"
+    ]
+   }
+  },
+  "koenkk/zigbee2mqtt": {
+   "exists": true,
+   "pull_count": 132987127,
+   "registered": "2018-04-26T07:49:30.702736Z",
+   "last_updated": "2026-12-15T15:03:00.069901Z",
+   "tags": 201,
+   "latest": {
+    "digest": "sha256:c8148d9f81561af71078b4d74515911748366c32ca6e8a722923b6d2e53ec76a",
+    "pushed": "2026-12-01T22:46:55.090819Z",
+    "same_digest": [
+     "2",
+     "2.14",
+     "2.14.4"
+    ]
+   }
+  },
+  "esphome/esphome": {
+   "exists": true,
+   "pull_count": 72689610,
+   "registered": "2019-02-13T12:52:12.293639Z",
+   "last_updated": "2026-12-17T02:17:32.863146Z",
+   "tags": 3154,
+   "latest": {
+    "digest": "sha256:b6b3e5196f1cf31bd8ea3223e45762b52aaca729a1b3e36284a4b28f21594f3e",
+    "pushed": "2026-12-16T22:29:57.229419Z",
+    "same_digest": [
+     "2026.12",
+     "stable",
+     "beta",
+     "2026.12.1"
+    ]
+   }
+  },
+  "fireflyiii/core": {
+   "exists": true,
+   "pull_count": 33580942,
+   "registered": "2021-05-04T04:24:04.359411Z",
+   "last_updated": "2026-12-17T18:09:40.332024Z",
+   "tags": 204,
+   "latest": {
+    "digest": "sha256:61f9a3ea1555ffa5335e4c2c40eb650a7a501e3609f056552bdef2157732d929",
+    "pushed": "2026-12-17T18:09:27.504421Z",
+    "same_digest": [
+     "version-6.7.21",
+     "version-6.7",
+     "version-6"
+    ]
+   }
+  },
+  "requarks/wiki": {
+   "exists": true,
+   "pull_count": 120751374,
+   "registered": "2016-12-31T21:17:23.022213Z",
+   "last_updated": "2026-12-17T08:32:28.984972Z",
+   "tags": 1672,
+   "latest": {
+    "digest": "sha256:e4708eed80c014449c0c8426c8d466c7a52a62131555bb44372fa48378b448b8",
+    "pushed": "2026-10-24T02:04:25.129946Z",
+    "same_digest": []
+   }
+  },
+  "linuxserver/hedgedoc": {
+   "exists": true,
+   "pull_count": 618973,
+   "registered": "2020-12-24T13:16:08.712668Z",
+   "last_updated": "2026-12-17T01:08:56.290723Z",
+   "tags": 982,
+   "latest": {
+    "digest": "sha256:2441cdf7def5666ab515d84e5f1595058934979576eaf4175e7408a471af87e7",
+    "pushed": "2026-12-17T01:08:38.90436Z",
+    "same_digest": [
+     "1.12.3",
+     "version-1.12.3",
+     "1.12.3-ls219"
+    ]
+   }
+  },
+  "mattermost/mattermost-team-edition": {
+   "exists": true,
+   "pull_count": 72095377,
+   "registered": "2018-06-07T08:48:28.585215Z",
+   "last_updated": "2026-12-17T11:08:53.139425Z",
+   "tags": 5852,
+   "latest": {
+    "digest": "sha256:a622768eb335d90f323f1be9358f62eaa642b0483daf25012bf9a9c1e0c7d956",
+    "pushed": "2026-12-17T11:08:52.830992Z",
+    "same_digest": [
+     "12.2",
+     "release-12.2",
+     "12.2.1"
+    ]
+   }
+  },
+  "library/rocket.chat": {
+   "exists": true,
+   "pull_count": 77497257,
+   "registered": "2015-08-13T16:38:43.124501Z",
+   "last_updated": "2026-12-09T18:42:56.609707Z",
+   "tags": 579,
+   "latest": {
+    "digest": "sha256:8841d59aec519e9ea0790fa915f0b3e1d2349a736a231a2121ca866501d44ec9",
+    "pushed": "2026-12-09T18:42:55.998746Z",
+    "same_digest": [
+     "9.1.0",
+     "9.1"
+    ]
+   }
+  },
+  "library/joomla": {
+   "exists": true,
+   "pull_count": 89627933,
+   "registered": "2015-08-04T18:39:08.087783Z",
+   "last_updated": "2026-12-17T21:48:34.016813Z",
+   "tags": 2729,
+   "latest": {
+    "digest": "sha256:d9223da74349dabbf460eb5cbb225cd79d69a51dde97099afaca77df1e8363d9",
+    "pushed": "2026-12-17T21:47:52.23809Z",
+    "same_digest": [
+     "php8.4-apache",
+     "php8.4",
+     "apache",
+     "6.2.2-php8.4-apache",
+     "6.2.2-php8.4",
+     "6.2.2-apache",
+     "6.2.2",
+     "6.2-php8.4-apache",
+     "6.2-php8.4",
+     "6.2-apache",
+     "6.2",
+     "6-php8.4-apache",
+     "6-php8.4",
+     "6-apache",
+     "6"
+    ]
+   }
+  },
+  "library/drupal": {
+   "exists": true,
+   "pull_count": 213104457,
+   "registered": "2015-04-28T23:45:55.880243Z",
+   "last_updated": "2026-12-17T19:07:24.75397Z",
+   "tags": 11691,
+   "latest": {
+    "digest": "sha256:6c32cc3f7f233f4e727ed1a13746a9265a446f05661b218d6ccc541c074b654e",
+    "pushed": "2026-12-17T19:06:53.545614Z",
+    "same_digest": [
+     "php8.5-apache-trixie",
+     "php8.5-apache",
+     "php8.5",
+     "apache-trixie",
+     "apache",
+     "12.0-php8.5-apache-trixie",
+     "12.0-php8.5-apache",
+     "12.0-php8.5",
+     "12.0-apache-trixie",
+     "12.0-apache",
+     "12.0",
+     "12-php8.5-apache-trixie",
+     "12-php8.5-apache",
+     "12-php8.5",
+     "12-apache-trixie",
+     "12-apache",
+     "12"
+    ]
+   }
+  },
+  "library/redmine": {
+   "exists": true,
+   "pull_count": 76456123,
+   "registered": "2015-08-07T01:00:57.806136Z",
+   "last_updated": "2026-12-16T15:50:47.516677Z",
+   "tags": 640,
+   "latest": {
+    "digest": "sha256:fe0cf9a87d286d1a213298e2e592903b20724dd573b39622570b315853b0fd4a",
+    "pushed": "2026-12-04T03:55:19.736745Z",
+    "same_digest": [
+     "trixie",
+     "7.0-trixie",
+     "7.0",
+     "7-trixie",
+     "7"
+    ]
+   }
+  },
+  "library/mediawiki": {
+   "exists": true,
+   "pull_count": 50870706,
+   "registered": "2017-08-24T18:18:39.100699Z",
+   "last_updated": "2026-12-17T23:18:15.519032Z",
+   "tags": 402,
+   "latest": {
+    "digest": "sha256:225096fc716bd4f7be0b3095f3c1ba0a824555aa12612e9e7289358ae6d9f7ad",
+    "pushed": "2026-12-17T23:17:57.011817Z",
+    "same_digest": [
+     "stable",
+     "lts",
+     "1.47.1",
+     "1.47"
+    ]
+   }
+  },
+  "nocodb/nocodb": {
+   "exists": true,
+   "pull_count": 24311071,
+   "registered": "2021-04-16T14:33:13.234547Z",
+   "last_updated": "2026-11-26T08:45:39.861333Z",
+   "tags": 326,
+   "latest": {
+    "digest": "sha256:f843d5aa8daa3bf6556a2e5ef210658af1b3c2103fba59010fb000cbdb770759",
+    "pushed": "2026-11-26T08:45:34.314722Z",
+    "same_digest": [
+     "2026.11.0"
+    ]
+   }
+  },
+  "directus/directus": {
+   "exists": true,
+   "pull_count": 51972143,
+   "registered": "2019-03-08T05:02:26.675291Z",
+   "last_updated": "2026-11-18T16:15:48.966574Z",
+   "tags": 534,
+   "latest": {
+    "digest": "sha256:f197911d949a37d882f781b0381955b851c86625435014cd67bdaf3eabcff2a7",
+    "pushed": "2026-11-18T16:15:48.503665Z",
+    "same_digest": [
+     "12",
+     "12.7",
+     "12.7.0"
+    ]
+   }
+  },
+  "miniflux/miniflux": {
+   "exists": true,
+   "pull_count": 36851218,
+   "registered": "2018-01-05T06:54:27.164721Z",
+   "last_updated": "2026-12-17T01:51:32.562538Z",
+   "tags": 187,
+   "latest": {
+    "digest": "sha256:80e9be0525e4aa9f73af94eeead7aa95bbbde719539ca0622ff9c344c6c7e4bf",
+    "pushed": "2026-11-29T22:02:01.121109Z",
+    "same_digest": [
+     "2.3.6"
+    ]
+   }
+  },
+  "wallabag/wallabag": {
+   "exists": true,
+   "pull_count": 69902955,
+   "registered": "2016-04-19T11:00:46.600701Z",
+   "last_updated": "2026-11-24T09:32:51.183697Z",
+   "tags": 61,
+   "latest": {
+    "digest": "sha256:957dd984804462367132482c37d7bd1512cabe8a9503ec22e06efddc2872942b",
+    "pushed": "2026-11-24T09:28:03.129824Z",
+    "same_digest": [
+     "2",
+     "2.6",
+     "2.6.19"
+    ]
+   }
+  },
+  "sissbruecker/linkding": {
+   "exists": true,
+   "pull_count": 11475030,
+   "registered": "2019-07-03T06:35:50.397268Z",
+   "last_updated": "2026-09-13T17:08:10.639592Z",
+   "tags": 195,
+   "latest": {
+    "digest": "sha256:e35cb50e0581178f245125ffaa909c565416c94c9f22ace305a7d234a4345522",
+    "pushed": "2026-09-13T16:19:36.269188Z",
+    "same_digest": [
+     "1.47.0"
+    ]
+   }
+  },
+  "searxng/searxng": {
+   "exists": true,
+   "pull_count": 135116949,
+   "registered": "2021-04-22T18:51:44.010525Z",
+   "last_updated": "2026-12-16T15:26:17.026629Z",
+   "tags": 1154,
+   "latest": {
+    "digest": "sha256:dd79ab04f65f3a68b5fcf5530b6fb51958b2e1e965c9e771318571e600fcd5f2",
+    "pushed": "2026-12-16T15:26:16.642924Z",
+    "same_digest": [
+     "2026.12.16-8394d4f5b"
+    ]
+   }
+  },
+  "dgtlmoon/changedetection.io": {
+   "exists": true,
+   "pull_count": 12470766,
+   "registered": "2021-01-28T10:26:14.19759Z",
+   "last_updated": "2026-12-17T15:09:31.761099Z",
+   "tags": 199,
+   "latest": {
+    "digest": "sha256:444db9ddda32fbec09b1026d3f9664367209fa1376b7e4f6cb11660fff45eb05",
+    "pushed": "2026-12-17T08:05:05.693328Z",
+    "same_digest": [
+     "0",
+     "0.71",
+     "0.71.4"
+    ]
+   }
+  },
+  "linuxserver/heimdall": {
+   "exists": true,
+   "pull_count": 589589990,
+   "registered": "2018-02-07T16:26:58.511273Z",
+   "last_updated": "2026-12-12T09:42:31.702634Z",
+   "tags": 4621,
+   "latest": {
+    "digest": "sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88",
+    "pushed": "2026-12-12T09:42:17.985381Z",
+    "same_digest": [
+     "2.8.5",
+     "version-v2.8.5",
+     "v2.8.5-ls377"
+    ]
+   }
+  },
+  "keycloak/keycloak": {
+   "exists": true,
+   "pull_count": 21344952,
+   "registered": "2022-05-12T16:28:58.544599Z",
+   "last_updated": "2026-12-17T06:44:54.690109Z",
+   "tags": 244,
+   "latest": {
+    "digest": "sha256:d4b6ba7b426d96b94d4b47d631d6eaa435c86a4857785491522aec92c51bc222",
+    "pushed": "2026-12-15T15:56:31.100108Z",
+    "same_digest": [
+     "26.8",
+     "26.8.3-0",
+     "26.8.3"
+    ]
+   }
+  },
+  "lldap/lldap": {
+   "exists": true,
+   "pull_count": 6914524,
+   "registered": "2023-04-05T16:04:13.104664Z",
+   "last_updated": "2026-12-05T01:39:51.303968Z",
+   "tags": 736,
+   "latest": {
+    "digest": "sha256:078a1704462c531aedd94fa6f2706b11e5541e9a2e889fff9d58a9cf2bc19073",
+    "pushed": "2026-12-05T01:35:16.253547Z",
+    "same_digest": [
+     "2026-12-05",
+     "2026-12-05-alpine",
+     "latest-alpine"
+    ]
+   }
+  },
+  "passbolt/passbolt": {
+   "exists": true,
+   "pull_count": 30242809,
+   "registered": "2017-06-05T10:02:29.912479Z",
+   "last_updated": "2026-12-17T15:07:14.650351Z",
+   "tags": 484,
+   "latest": {
+    "digest": "sha256:ee3dc28a605c4a9a08637e506cf976abec68eabd58b8c96796acd8addd78a8de",
+    "pushed": "2026-12-17T15:05:42.470216Z",
+    "same_digest": [
+     "5.19.0-1-ce",
+     "latest-ce"
+    ]
+   }
+  },
+  "library/sonarqube": {
+   "exists": true,
+   "pull_count": 1233821219,
+   "registered": "2015-05-20T22:20:50.835749Z",
+   "last_updated": "2026-12-16T07:54:20.402473Z",
+   "tags": 831,
+   "latest": {
+    "digest": "sha256:823d10b1fb7b1524c9abd339f13caefbe52a5d1e26f5b3d436099b0aa7e941dc",
+    "pushed": "2026-12-16T07:54:19.800725Z",
+    "same_digest": [
+     "community",
+     "26.12.0.136340-community"
+    ]
+   }
+  },
+  "sonatype/nexus3": {
+   "exists": true,
+   "pull_count": 206054418,
+   "registered": "2016-04-05T20:31:35.382771Z",
+   "last_updated": "2026-12-11T09:45:46.301461Z",
+   "tags": 606,
+   "latest": {
+    "digest": "sha256:a42004464801b1d873efade58fc8b9a974bd2855362b0fd034eed9102a92c94b",
+    "pushed": "2026-12-10T15:12:44.14364Z",
+    "same_digest": [
+     "3.99.2",
+     "3.99.2-alpine"
+    ]
+   }
+  },
+  "drone/drone": {
+   "exists": true,
+   "pull_count": 188685792,
+   "registered": "2015-02-19T06:51:16.464399Z",
+   "last_updated": "2026-11-27T10:44:43.996078Z",
+   "tags": 428,
+   "latest": {
+    "digest": "sha256:655d85470f24ae2402e6a8333c8380088844a0fe2c7e764778f86fa6de9c1b94",
+    "pushed": "2026-04-20T11:24:39.513181Z",
+    "same_digest": []
+   }
+  },
+  "twinproduction/gatus": {
+   "exists": true,
+   "pull_count": 62932516,
+   "registered": "2019-09-14T23:22:19.532545Z",
+   "last_updated": "2026-12-12T18:33:59.441498Z",
+   "tags": 136,
+   "latest": {
+    "digest": "sha256:6bde4cf35335699e364655970f9d0d0c09eac35e4e7b2fdfe6919a5eaca73c44",
+    "pushed": "2026-12-12T18:33:58.644094Z",
+    "same_digest": []
+   }
+  },
+  "healthchecks/healthchecks": {
+   "exists": true,
+   "pull_count": 3253195,
+   "registered": "2021-07-02T13:43:01.233708Z",
+   "last_updated": "2026-12-14T09:37:26.652988Z",
+   "tags": 52,
+   "latest": {
+    "digest": "sha256:b9bbb91f605a57715808cb0c356e7e426727cd0223cc4138d1d2ef07b073f09b",
+    "pushed": "2026-12-14T09:37:25.948335Z",
+    "same_digest": [
+     "v5.1"
+    ]
+   }
+  },
+  "nicolargo/glances": {
+   "exists": true,
+   "pull_count": 132269697,
+   "registered": "2015-11-27T10:05:54.870994Z",
+   "last_updated": "2026-12-15T16:41:24.682374Z",
+   "tags": 285,
+   "latest": {
+    "digest": "sha256:250b2323f3bec09464c1e88aa8fe38cb0cd15200436db7f02a5ce9d5fa5a3e80",
+    "pushed": "2026-12-05T15:39:48.332596Z",
+    "same_digest": []
+   }
+  },
+  "prom/node-exporter": {
+   "exists": true,
+   "pull_count": 4039389836,
+   "registered": "2014-10-21T19:54:57.825527Z",
+   "last_updated": "2026-12-17T22:45:16.848799Z",
+   "tags": 63,
+   "latest": {
+    "digest": "sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe",
+    "pushed": "2026-11-19T17:56:36.399375Z",
+    "same_digest": [
+     "v1",
+     "v1-busybox",
+     "latest-busybox",
+     "v1.13.1",
+     "v1.13.1-busybox"
+    ]
+   }
+  },
+  "prom/alertmanager": {
+   "exists": true,
+   "pull_count": 497826213,
+   "registered": "2014-10-28T18:20:05.072172Z",
+   "last_updated": "2026-12-17T08:19:12.134632Z",
+   "tags": 100,
+   "latest": {
+    "digest": "sha256:4e3d029e69c7f61dd53a2b31a3dc427a2b81736cffca185c0854075e07969e36",
+    "pushed": "2026-11-24T22:34:18.586808Z",
+    "same_digest": [
+     "v0",
+     "v0.35.1"
+    ]
+   }
+  },
+  "library/telegraf": {
+   "exists": true,
+   "pull_count": 652383076,
+   "registered": "2016-05-12T16:50:53.658088Z",
+   "last_updated": "2026-12-15T20:10:48.639123Z",
+   "tags": 486,
+   "latest": {
+    "digest": "sha256:ac787d975a93b4f0cb8d3d80ebe589286f3451496c86f1a744caa244f86ca203",
+    "pushed": "2026-12-15T20:10:45.801061Z",
+    "same_digest": [
+     "1.41.0",
+     "1.41"
+    ]
+   }
+  },
+  "grafana/tempo": {
+   "exists": true,
+   "pull_count": 121224575,
+   "registered": "2020-10-23T07:57:30.061042Z",
+   "last_updated": "2026-12-17T12:37:43.772286Z",
+   "tags": 14551,
+   "latest": {
+    "digest": "sha256:1ce31d6d7ffab62189685e8c47881d4a561c5d38bd0dbd66e40ca83cef07923d",
+    "pushed": "2026-06-02T19:03:40.384094Z",
+    "same_digest": []
+   }
+  },
+  "jaegertracing/all-in-one": {
+   "exists": true,
+   "pull_count": 784996106,
+   "registered": "2017-04-05T19:04:09.625798Z",
+   "last_updated": "2025-12-03T17:07:59.916066Z",
+   "tags": 650,
+   "latest": {
+    "digest": "sha256:ab6f1a1f0fb49ea08bcd19f6b84f6081d0d44b364b6de148e1798eb5816bacac",
+    "pushed": "2025-12-03T17:07:58.578836Z",
+    "same_digest": [
+     "1.76.0"
+    ]
+   }
+  },
+  "otel/opentelemetry-collector-contrib": {
+   "exists": true,
+   "pull_count": 1470275702,
+   "registered": "2020-03-24T20:30:42.140093Z",
+   "last_updated": "2026-12-17T02:33:49.262947Z",
+   "tags": 6418,
+   "latest": {
+    "digest": "sha256:f563e1c93442c64c14b6922c9ec92ef611b74af509987e17014e685d64f2b8d0",
+    "pushed": "2026-12-11T03:21:23.633525Z",
+    "same_digest": [
+     "0.167.0"
+    ]
+   }
+  },
+  "zabbix/zabbix-server-pgsql": {
+   "exists": true,
+   "pull_count": 25412375,
+   "registered": "2016-08-03T09:04:05.251866Z",
+   "last_updated": "2026-12-17T13:18:39.869992Z",
+   "tags": 2648,
+   "latest": {
+    "digest": "sha256:c8851aad2d4b2b1b0ff0155575e03028942c86927ed086b306f26217c3c3efc7",
+    "pushed": "2026-12-08T07:04:10.768886Z",
+    "same_digest": [
+     "alpine-latest",
+     "8.0-alpine-latest",
+     "alpine-8.0-latest"
+    ]
+   }
+  },
+  "gotify/server": {
+   "exists": true,
+   "pull_count": 49941087,
+   "registered": "2018-02-23T17:03:22.536347Z",
+   "last_updated": "2026-12-15T19:51:24.445411Z",
+   "tags": 87,
+   "latest": {
+    "digest": "sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb",
+    "pushed": "2026-12-04T20:54:00.862088Z",
+    "same_digest": [
+     "3",
+     "3.2",
+     "3.2.0"
+    ]
+   }
+  },
+  "netboxcommunity/netbox": {
+   "exists": true,
+   "pull_count": 63041259,
+   "registered": "2019-01-30T15:29:35.051064Z",
+   "last_updated": "2026-12-17T12:01:31.663543Z",
+   "tags": 822,
+   "latest": {
+    "digest": "sha256:7d19f1abc91d3819b110b387a6610614274d90bfa106ef33c9f30ec46e52bb43",
+    "pushed": "2026-12-10T21:26:44.222182Z",
+    "same_digest": [
+     "latest-5.1.2",
+     "v4.7-5.1.2",
+     "v4.7",
+     "v4.7.7-5.1.2",
+     "v4.7.7"
+    ]
+   }
+  },
+  "mailserver/docker-mailserver": {
+   "exists": true,
+   "pull_count": 12928539,
+   "registered": "2021-01-12T14:21:07.440635Z",
+   "last_updated": "2026-12-17T15:32:02.796842Z",
+   "tags": 92,
+   "latest": {
+    "digest": "sha256:38b84af8852c578a9a1cc8a5fbd5f2c9b6caddfac7048d0c2b46b4d2f5b122b7",
+    "pushed": "2026-12-16T04:45:50.477355Z",
+    "same_digest": [
+     "17.0.0-r10",
+     "17.0.0",
+     "17.0",
+     "17"
+    ]
+   }
+  },
+  "roundcube/roundcubemail": {
+   "exists": true,
+   "pull_count": 24304517,
+   "registered": "2017-11-19T20:46:36.434146Z",
+   "last_updated": "2026-12-17T19:41:14.331268Z",
+   "tags": 296,
+   "latest": {
+    "digest": "sha256:8641bc68a66dac8929aef6782c32c18aa247413a0f0b571e16204039ad2e5497",
+    "pushed": "2026-12-17T19:15:39.804598Z",
+    "same_digest": [
+     "latest-apache",
+     "1.7.x-apache",
+     "1.7.7-apache"
+    ]
+   }
+  },
+  "duplicati/duplicati": {
+   "exists": true,
+   "pull_count": 17269327,
+   "registered": "2018-02-18T11:31:55.906696Z",
+   "last_updated": "2026-12-16T08:24:00.130637Z",
+   "tags": 362,
+   "latest": {
+    "digest": "sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937",
+    "pushed": "2026-11-30T18:58:23.980956Z",
+    "same_digest": [
+     "2.4.1.2",
+     "2.4.1.2-stable",
+     "stable"
+    ]
+   }
+  },
+  "kopia/kopia": {
+   "exists": true,
+   "pull_count": 8393126,
+   "registered": "2021-03-19T14:50:04.235915Z",
+   "last_updated": "2026-11-10T23:38:53.573301Z",
+   "tags": 1535,
+   "latest": {
+    "digest": "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
+    "pushed": "2026-06-16T01:32:10.626467Z",
+    "same_digest": [
+     "0.23",
+     "testing",
+     "0.23.1"
+    ]
+   }
+  },
+  "restic/rest-server": {
+   "exists": true,
+   "pull_count": 5234434,
+   "registered": "2017-07-23T09:11:03.910861Z",
+   "last_updated": "2026-11-23T20:45:40.344875Z",
+   "tags": 41,
+   "latest": {
+    "digest": "sha256:5922067eb6f1ed8a632bc56101677ab4968a3b88a28806423e95ebb5eeecdebb",
+    "pushed": "2026-11-23T20:45:39.545527Z",
+    "same_digest": [
+     "0.15.0"
+    ]
+   }
+  },
+  "lucaslorentz/caddy-docker-proxy": {
+   "exists": true,
+   "pull_count": 13593874,
+   "registered": "2017-06-13T06:00:02.711594Z",
+   "last_updated": "2026-12-06T13:50:49.695079Z",
+   "tags": 304,
+   "latest": {
+    "digest": "sha256:4c14f2ddb9c259903c464ac0423c936b10757bda7c57f8eb34b93efa903c8b8d",
+    "pushed": "2026-07-02T06:43:48.168262Z",
+    "same_digest": [
+     "2.13",
+     "2.13.1"
+    ]
+   }
+  },
+  "library/golang": {
+   "exists": true,
+   "pull_count": 2858832181,
+   "registered": "2014-08-05T15:28:00.692549Z",
+   "last_updated": "2026-12-17T22:24:57.769522Z",
+   "tags": 5226,
+   "latest": {
+    "digest": "sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb",
+    "pushed": "2026-12-11T10:24:09.263408Z",
+    "same_digest": [
+     "1.27.5",
+     "1.27",
+     "1"
+    ]
+   }
+  },
+  "library/ruby": {
+   "exists": true,
+   "pull_count": 1609767093,
+   "registered": "2014-06-06T22:54:28Z",
+   "last_updated": "2026-12-16T11:00:25.216312Z",
+   "tags": 1856,
+   "latest": {
+    "digest": "sha256:d5115d88dd8b35eaea515d02f12c29aba5d2c4db287016914201b2f008a76476",
+    "pushed": "2026-12-06T22:59:28.390615Z",
+    "same_digest": [
+     "trixie",
+     "4.0.10-trixie",
+     "4.0.10",
+     "4.0-trixie",
+     "4.0",
+     "4-trixie",
+     "4"
+    ]
+   }
+  },
+  "library/rust": {
+   "exists": true,
+   "pull_count": 201470818,
+   "registered": "2017-08-10T21:45:13.885626Z",
+   "last_updated": "2026-12-16T10:44:59.158844Z",
+   "tags": 1844,
+   "latest": {
+    "digest": "sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2",
+    "pushed": "2026-12-07T04:44:57.894144Z",
+    "same_digest": [
+     "trixie",
+     "1.100.1-trixie",
+     "1.100.1",
+     "1.100-trixie",
+     "1.100",
+     "1-trixie",
+     "1"
+    ]
+   }
+  },
+  "library/eclipse-temurin": {
+   "exists": true,
+   "pull_count": 417449589,
+   "registered": "2021-08-13T21:48:42.393375Z",
+   "last_updated": "2026-12-16T11:17:28.864297Z",
+   "tags": 3985,
+   "latest": {
+    "digest": "sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677",
+    "pushed": "2026-12-11T02:28:04.973411Z",
+    "same_digest": []
+   }
+  },
+  "library/tomcat": {
+   "exists": true,
+   "pull_count": 837472974,
+   "registered": "2014-10-27T17:28:47.715247Z",
+   "last_updated": "2026-12-16T13:38:47.530041Z",
+   "tags": 10586,
+   "latest": {
+    "digest": "sha256:15840dc67c136328a4b979ae6161566197627b9ffd1a7277cfd958237e014854",
+    "pushed": "2026-12-08T22:49:56.623035Z",
+    "same_digest": []
+   }
+  },
+  "library/alpine": {
+   "exists": true,
+   "pull_count": 12732407565,
+   "registered": "2015-03-17T23:16:05.407728Z",
+   "last_updated": "2026-12-16T05:24:35.896105Z",
+   "tags": 236,
+   "latest": {
+    "digest": "sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+    "pushed": "2026-12-16T05:24:33.751122Z",
+    "same_digest": [
+     "3.25.1",
+     "3.25",
+     "3"
+    ]
+   }
+  },
+  "library/debian": {
+   "exists": true,
+   "pull_count": 1871102053,
+   "registered": "2014-01-03T19:39:02Z",
+   "last_updated": "2026-11-25T20:24:21.196594Z",
+   "tags": 3110,
+   "latest": {
+    "digest": "sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2",
+    "pushed": "2026-11-24T05:25:27.648749Z",
+    "same_digest": [
+     "trixie-20261123",
+     "trixie",
+     "13.8",
+     "13"
+    ]
+   }
+  },
+  "library/ubuntu": {
+   "exists": true,
+   "pull_count": 10266903728,
+   "registered": "2013-04-30T20:54:50Z",
+   "last_updated": "2026-12-16T13:04:24.397376Z",
+   "tags": 776,
+   "latest": {
+    "digest": "sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd",
+    "pushed": "2026-12-03T07:04:30.590036Z",
+    "same_digest": [
+     "resolute-20261123",
+     "resolute",
+     "26.04"
+    ]
+   }
+  }
+ }
+}

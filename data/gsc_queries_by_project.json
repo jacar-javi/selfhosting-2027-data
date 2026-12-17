@@ -1,0 +1,439 @@
+{
+ "from": "2026-09-18",
+ "to": "2026-12-15",
+ "total_impressions": 161578,
+ "error_shaped_impressions": 5360,
+ "by_project": {
+  "minio": {
+   "impressions": 4767,
+   "clicks": 514,
+   "error_impressions": 1786
+  },
+  "openbao": {
+   "impressions": 1305,
+   "clicks": 32,
+   "error_impressions": 0
+  },
+  "portainer": {
+   "impressions": 1955,
+   "clicks": 34,
+   "error_impressions": 4
+  },
+  "k3s": {
+   "impressions": 1619,
+   "clicks": 20,
+   "error_impressions": 0
+  },
+  "ollama": {
+   "impressions": 3338,
+   "clicks": 26,
+   "error_impressions": 228
+  },
+  "filebrowser": {
+   "impressions": 1139,
+   "clicks": 12,
+   "error_impressions": 0
+  },
+  "jellyfin": {
+   "impressions": 2027,
+   "clicks": 26,
+   "error_impressions": 77
+  },
+  "n8n": {
+   "impressions": 695,
+   "clicks": 5,
+   "error_impressions": 0
+  },
+  "home-assistant": {
+   "impressions": 158,
+   "clicks": 4,
+   "error_impressions": 0
+  },
+  "immich": {
+   "impressions": 160,
+   "clicks": 6,
+   "error_impressions": 64
+  },
+  "nextcloud": {
+   "impressions": 443,
+   "clicks": 5,
+   "error_impressions": 15
+  },
+  "uptime-kuma": {
+   "impressions": 1204,
+   "clicks": 3,
+   "error_impressions": 0
+  },
+  "vaultwarden": {
+   "impressions": 609,
+   "clicks": 4,
+   "error_impressions": 1
+  },
+  "authentik": {
+   "impressions": 653,
+   "clicks": 1,
+   "error_impressions": 12
+  },
+  "changedetection": {
+   "impressions": 4,
+   "clicks": 1,
+   "error_impressions": 0
+  },
+  "crowdsec": {
+   "impressions": 77,
+   "clicks": 1,
+   "error_impressions": 0
+  },
+  "frigate": {
+   "impressions": 23,
+   "clicks": 1,
+   "error_impressions": 0
+  },
+  "gitea": {
+   "impressions": 211,
+   "clicks": 3,
+   "error_impressions": 0
+  },
+  "glances": {
+   "impressions": 163,
+   "clicks": 2,
+   "error_impressions": 0
+  },
+  "langfuse": {
+   "impressions": 376,
+   "clicks": 2,
+   "error_impressions": 0
+  },
+  "vllm": {
+   "impressions": 78,
+   "clicks": 2,
+   "error_impressions": 0
+  },
+  "ntfy": {
+   "impressions": 178,
+   "clicks": 2,
+   "error_impressions": 1
+  },
+  "paperless-ngx": {
+   "impressions": 255,
+   "clicks": 3,
+   "error_impressions": 0
+  },
+  "postgresql": {
+   "impressions": 509,
+   "clicks": 5,
+   "error_impressions": 1
+  },
+  "redis": {
+   "impressions": 99,
+   "clicks": 1,
+   "error_impressions": 0
+  },
+  "seafile": {
+   "impressions": 96,
+   "clicks": 1,
+   "error_impressions": 0
+  },
+  "nginx": {
+   "impressions": 54,
+   "clicks": 1,
+   "error_impressions": 0
+  },
+  "dify": {
+   "impressions": 418,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "wikijs": {
+   "impressions": 62,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "mariadb": {
+   "impressions": 179,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "adguard-home": {
+   "impressions": 22,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "traefik": {
+   "impressions": 101,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "tempo": {
+   "impressions": 15,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "renovate": {
+   "impressions": 107,
+   "clicks": 0,
+   "error_impressions": 2
+  },
+  "anythingllm": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "jenkins": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "influxdb": {
+   "impressions": 113,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "gitlab": {
+   "impressions": 259,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "vault": {
+   "impressions": 521,
+   "clicks": 0,
+   "error_impressions": 1
+  },
+  "valkey": {
+   "impressions": 11,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "keycloak": {
+   "impressions": 47,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "beszel": {
+   "impressions": 14,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "caddy": {
+   "impressions": 32,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "cadvisor": {
+   "impressions": 4,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "clickhouse": {
+   "impressions": 6,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "open-webui": {
+   "impressions": 52,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "transmission": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "wordpress": {
+   "impressions": 17,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "prometheus": {
+   "impressions": 3,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "couchdb": {
+   "impressions": 5,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "netbird": {
+   "impressions": 6,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "elasticsearch": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "pi-hole": {
+   "impressions": 109,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "gatus": {
+   "impressions": 84,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "homarr": {
+   "impressions": 13,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "homepage": {
+   "impressions": 10,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "dozzle": {
+   "impressions": 16,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "loki": {
+   "impressions": 49,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "node-red": {
+   "impressions": 5,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "rustfs": {
+   "impressions": 4,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "syncthing": {
+   "impressions": 7,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "dockge": {
+   "impressions": 2,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "qdrant": {
+   "impressions": 228,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "dokploy": {
+   "impressions": 3,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "duplicati": {
+   "impressions": 19,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "firefly-iii": {
+   "impressions": 19,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "flowise": {
+   "impressions": 104,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "docker-registry": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "gotify": {
+   "impressions": 2,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "grafana": {
+   "impressions": 43,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "headscale": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "heimdall": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "tailscale": {
+   "impressions": 2,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "zookeeper": {
+   "impressions": 17,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "watchtower": {
+   "impressions": 5,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "bookstack": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "rabbitmq": {
+   "impressions": 293,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "miniflux": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "mongodb": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "mysql": {
+   "impressions": 5,
+   "clicks": 0,
+   "error_impressions": 2
+  },
+  "netdata": {
+   "impressions": 6,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "outline": {
+   "impressions": 2,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "adminer": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "searxng": {
+   "impressions": 16,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "weaviate": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  },
+  "wg-easy": {
+   "impressions": 1,
+   "clicks": 0,
+   "error_impressions": 0
+  }
+ },
+ "note": "Language runtimes left out: their names match searches about the language, not the image."
+}
